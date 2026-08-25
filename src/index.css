@@ -39,6 +39,7 @@
 
 @layer base {
   html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 76px; }
   body {
     background: var(--c-black);
     color: var(--c-white);

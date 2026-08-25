@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { useFadeUp } from "@/hooks/useFadeUp";
+import { scrollToSection } from "@/lib/scrollToSection";
 import Nav from "@/components/Nav";
 import Logo from "@/components/Logo";
 import DemoRequestDialog from "@/components/DemoRequestDialog";
@@ -423,6 +425,12 @@ export const DM_FEATURES = [
 /* ───────────── Page ───────────── */
 const Index = () => {
   useFadeUp();
+  const location = useLocation();
+
+  useEffect(() => {
+    if (!location.hash) return;
+    return scrollToSection(location.hash.slice(1));
+  }, [location.hash]);
 
   return (
     <div id="top" className="relative">

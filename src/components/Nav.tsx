@@ -1,21 +1,27 @@
 import { useEffect, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Menu, X, ArrowRight } from "lucide-react";
 import Logo from "./Logo";
+import { scrollToSection } from "@/lib/scrollToSection";
 
 const links = [
-  { href: "#home", label: "Home", id: "home" },
-  { href: "#clubis", label: "ClubIS", id: "clubis" },
-  { href: "#scuole-calcio", label: "Scuole Calcio", id: "scuole-calcio" },
-  { href: "#dmscout", label: "DM Scout", id: "dmscout" },
-  { href: "#prezzi", label: "Prezzi", id: "prezzi" },
-  { href: "#contatti", label: "Contatti", id: "contatti" },
+  { label: "Home", id: "home" },
+  { label: "ClubIS", id: "clubis" },
+  { label: "Scuole Calcio", id: "scuole-calcio" },
+  { label: "DM Scout", id: "dmscout" },
+  { label: "Prezzi", id: "prezzi" },
+  { label: "Contatti", id: "contatti" },
 ];
 
 export default function Nav() {
   const [active, setActive] = useState("home");
   const [open, setOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const isHome = location.pathname === "/";
 
   useEffect(() => {
+    if (!isHome) return;
     const ids = links.map((l) => l.id);
     const onScroll = () => {
       const y = window.scrollY + 120;
@@ -29,7 +35,20 @@ export default function Nav() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [isHome]);
+
+  const handleSectionClick = (id: string) => (e: React.MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    setOpen(false);
+    if (isHome) {
+      scrollToSection(id);
+    } else {
+      navigate(`/#${id}`);
+    }
+  };
+
+  const hrefFor = (id: string) => (isHome ? `#${id}` : `/#${id}`);
 
   return (
     <nav
@@ -42,19 +61,20 @@ export default function Nav() {
       }}
     >
       <div className="max-w-7xl mx-auto h-full px-5 md:px-8 flex items-center justify-between">
-        <a href="#home" onClick={() => setOpen(false)}><Logo /></a>
+        <a href={hrefFor("home")} onClick={handleSectionClick("home")}><Logo /></a>
 
         <div className="hidden md:flex items-center gap-7">
           {links.map((l) => (
             <a
               key={l.id}
-              href={l.href}
-              className={`nav-link ${active === l.id ? "active" : ""}`}
+              href={hrefFor(l.id)}
+              onClick={handleSectionClick(l.id)}
+              className={`nav-link ${isHome && active === l.id ? "active" : ""}`}
             >
               {l.label}
             </a>
           ))}
-          <a href="#contatti" className="btn-primary !py-2.5 !px-4 !text-[12px]">
+          <a href={hrefFor("contatti")} onClick={handleSectionClick("contatti")} className="btn-primary !py-2.5 !px-4 !text-[12px]">
             Inizia Gratis <ArrowRight size={14} />
           </a>
         </div>
@@ -76,14 +96,14 @@ export default function Nav() {
             {links.map((l) => (
               <a
                 key={l.id}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                className={`nav-link text-base ${active === l.id ? "active" : ""}`}
+                href={hrefFor(l.id)}
+                onClick={handleSectionClick(l.id)}
+                className={`nav-link text-base ${isHome && active === l.id ? "active" : ""}`}
               >
                 {l.label}
               </a>
             ))}
-            <a href="#contatti" onClick={() => setOpen(false)} className="btn-primary self-start">
+            <a href={hrefFor("contatti")} onClick={handleSectionClick("contatti")} className="btn-primary self-start">
               Inizia Gratis <ArrowRight size={14} />
             </a>
           </div>
