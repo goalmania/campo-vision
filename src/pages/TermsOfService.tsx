@@ -161,7 +161,7 @@ const TermsOfService = () => {
               <p>
                 I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversia relativa
                 all'interpretazione, esecuzione o risoluzione dei presenti Termini, sarà competente in via esclusiva
-                il <span className="text-cis-white">[FORO COMPETENTE]</span>, salvo le disposizioni inderogabili di
+                il <span className="text-cis-white">Foro di Trani</span>, salvo le disposizioni inderogabili di
                 legge a tutela dei consumatori.
               </p>
             </Section>
