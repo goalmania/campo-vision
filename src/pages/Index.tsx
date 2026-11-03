@@ -41,7 +41,7 @@ import {
 } from "lucide-react";
 
 const WHATSAPP_HREF =
-  "https://wa.me/393334218596?text=" +
+  "https://wa.me/393510800258?text=" +
   encodeURIComponent("Ciao, ho visto ClubIS sul sito e vorrei parlare con voi per la mia società.");
 
 /* ───────────── helpers ───────────── */
@@ -714,8 +714,8 @@ const Index = () => {
               info@dmfootballservices.it
             </a>
             <span className="hidden sm:inline text-cis-muted">·</span>
-            <a href="tel:+393334218596" className="text-cis-white hover:text-cis-green underline underline-offset-4">
-              +39 333 421 8596
+            <a href="tel:+393510800258" className="text-cis-white hover:text-cis-green underline underline-offset-4">
+              +39 351 080 0258
             </a>
           </div>
 

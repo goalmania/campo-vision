@@ -8,7 +8,7 @@ import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
 import { ARTICLES } from "@/data/articles";
 
 const WHATSAPP_HREF =
-  "https://wa.me/393334218596?text=" +
+  "https://wa.me/393510800258?text=" +
   encodeURIComponent("Ciao, ho letto la vostra guida su ClubIS e vorrei parlare con voi per la mia società.");
 
 const ArticlePage = () => {

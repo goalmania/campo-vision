@@ -6,7 +6,7 @@ import { leadFormSchema, LeadFormValues, submitLeadForm, LeadFormNotConfiguredEr
 import { toast } from "@/components/ui/sonner";
 
 const WHATSAPP_FALLBACK_HREF =
-  "https://wa.me/393334218596?text=" +
+  "https://wa.me/393510800258?text=" +
   encodeURIComponent("Ciao, ho provato a inviare una richiesta demo dal sito ma non è andata a buon fine. Vorrei parlare con voi per la mia società.");
 
 interface DemoRequestFormProps {

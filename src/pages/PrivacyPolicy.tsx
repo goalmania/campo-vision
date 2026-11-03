@@ -64,19 +64,19 @@ const PrivacyPolicy = () => {
           <div className="mt-16 space-y-14">
             <Section n="1" title="Titolare del trattamento">
               <p>
-                Il Titolare del trattamento dei dati è <span className="text-cis-white">DM Football Services di Paolo Di Muro</span>,
+                Il Titolare del trattamento dei dati è <span className="text-cis-white">DM Football Services</span>,
                 operante con il marchio "DM Football Services", con sede legale in <span className="text-cis-white">Via dei Gelsomini, 76012 Canosa di Puglia (BT)</span>,
                 C.F. <span className="text-cis-white">DMRPLA07C29B619Q</span>.
               </p>
               <p>
                 Per qualsiasi richiesta relativa al trattamento dei dati personali, il Titolare è contattabile
                 all'indirizzo email <a href="mailto:info@dmfootballservices.it" className="text-cis-green underline underline-offset-4">info@dmfootballservices.it</a> o
-                al numero <a href="tel:+393334218596" className="text-cis-green underline underline-offset-4">+39 333 421 8596</a>.
+                al numero <a href="tel:+393510800258" className="text-cis-green underline underline-offset-4">+39 351 080 0258</a>.
               </p>
               <p>
                 Responsabile della Protezione dei Dati (DPO): non è stata nominata una figura distinta, non essendo
                 obbligatoria per l'attività svolta; le richieste relative al trattamento dei dati possono essere indirizzate
-                direttamente al Titolare, <span className="text-cis-white">Paolo Di Muro</span>, ai recapiti sopra indicati.
+                direttamente al Titolare ai recapiti sopra indicati.
               </p>
             </Section>
 
@@ -175,7 +175,7 @@ const PrivacyPolicy = () => {
               <p>
                 Per esercitare i diritti sopra descritti, puoi contattare il Titolare del trattamento all'indirizzo
                 email <a href="mailto:info@dmfootballservices.it" className="text-cis-green underline underline-offset-4">info@dmfootballservices.it</a> o
-                al numero <a href="tel:+393334218596" className="text-cis-green underline underline-offset-4">+39 333 421 8596</a>. Risponderemo alla tua richiesta entro i termini previsti dalla normativa vigente.
+                al numero <a href="tel:+393510800258" className="text-cis-green underline underline-offset-4">+39 351 080 0258</a>. Risponderemo alla tua richiesta entro i termini previsti dalla normativa vigente.
               </p>
             </Section>
 

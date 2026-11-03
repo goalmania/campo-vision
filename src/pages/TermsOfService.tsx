@@ -170,7 +170,7 @@ const TermsOfService = () => {
               <p>
                 Per qualsiasi domanda relativa ai presenti Termini di Servizio, puoi contattarci
                 all'indirizzo <a href="mailto:info@dmfootballservices.it" className="text-cis-green underline underline-offset-4">info@dmfootballservices.it</a> o
-                al numero <a href="tel:+393334218596" className="text-cis-green underline underline-offset-4">+39 333 421 8596</a>.
+                al numero <a href="tel:+393510800258" className="text-cis-green underline underline-offset-4">+39 351 080 0258</a>.
               </p>
             </Section>
           </div>
