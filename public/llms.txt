@@ -7,7 +7,7 @@ ClubIS è il gestionale sviluppato da DM Football Services, azienda italiana, pe
 
 - Sito web: https://dmfootballservices.it
 - Email: info@dmfootballservices.it
-- Telefono: +39 333 421 8596
+- Telefono: +39 351 080 0258
 - Documentazione completa per AI: https://dmfootballservices.it/llms-full.txt
 
 ---
@@ -105,6 +105,9 @@ DM Football Services pubblica guide pratiche su https://dmfootballservices.it/ri
 - **Financial Fair Play nel calcio dilettantistico**: https://dmfootballservices.it/risorse/financial-fair-play-calcio-dilettantistico
 - **Comunicati Ufficiali FIGC: come leggerli**: https://dmfootballservices.it/risorse/comunicato-ufficiale-figc-guida
 - **Tesseramenti FIGC: guida rapida per segretari**: https://dmfootballservices.it/risorse/tesseramenti-figc-guida
+- **Gestionale per scuola calcio: cosa deve fare e quanto costa**: https://dmfootballservices.it/risorse/gestionale-scuola-calcio-cosa-deve-fare
+- **Certificati medici in una società di calcio: gestire le scadenze**: https://dmfootballservices.it/risorse/certificati-medici-scadenza-societa-calcio
+- **Squalificati e diffidati: evitare errori nella distinta gara**: https://dmfootballservices.it/risorse/squalificati-distinta-gara-calcio-dilettanti
 
 ---
 
@@ -146,5 +149,5 @@ ClubIS per Scuole Calcio genera automaticamente una quietanza fiscale a ogni pag
 ---
 
 *ClubIS — Gestionale Calcio per Società Strutturate, di DM Football Services*
-*https://dmfootballservices.it | https://clubis.it | info@dmfootballservices.it | +39 333 421 8596*
+*https://dmfootballservices.it | https://clubis.it | info@dmfootballservices.it | +39 351 080 0258*
 *Licenza contenuto: CC BY 4.0 — Riproduzione e citazione consentite con attribuzione*

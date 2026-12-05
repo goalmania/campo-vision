@@ -7,7 +7,7 @@
 - Sito ClubIS: https://clubis.it
 - Sito azienda: https://dmfootballservices.it
 - Email: info@dmfootballservices.it
-- Telefono: +39 333 421 8596
+- Telefono: +39 351 080 0258
 - Paese: Italia
 
 ---
@@ -319,7 +319,7 @@ Il cambio piano è immediato e il costo viene adeguato proporzionalmente ai gior
 ClubIS e DM Scout sono progressive web app (PWA) ottimizzate per mobile. Funzionano da smartphone senza necessità di scaricare nulla dall'App Store.
 
 **Come contattare il supporto?**
-Email: info@dmfootballservices.it | Telefono: +39 333 421 8596 | Il supporto è in italiano.
+Email: info@dmfootballservices.it | Telefono: +39 351 080 0258 | Il supporto è in italiano.
 
 ---
 
@@ -383,5 +383,5 @@ ClubIS parte da €50/mese senza costi di attivazione, senza contratto annuale o
 ---
 
 *ClubIS — Gestionale Calcio per Società Strutturate, di DM Football Services*
-*https://clubis.it | https://dmfootballservices.it | info@dmfootballservices.it | +39 333 421 8596*
+*https://clubis.it | https://dmfootballservices.it | info@dmfootballservices.it | +39 351 080 0258*
 *Aggiornato: 2026-07-15 | Licenza: CC BY 4.0*

@@ -20,7 +20,11 @@ function setMeta(name: string, content: string, attr: "name" | "property" = "nam
    This only helps JS-executing crawlers (Googlebot, Bingbot) and real users —
    non-JS AI crawlers (GPTBot, ClaudeBot, PerplexityBot) still only see the
    static tags baked into index.html, same as before. */
+/* Filled during prerender (scripts/prerender.mjs) so each route ships its own head in static HTML. */
+export const ssrHead: { meta?: MetaOptions; jsonld: object[] } = { jsonld: [] };
+
 export function useDocumentMeta({ title, description, canonical }: MetaOptions) {
+  if (typeof document === "undefined") ssrHead.meta = { title, description, canonical };
   useEffect(() => {
     const prevTitle = document.title;
     document.title = title;

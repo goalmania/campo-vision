@@ -41,20 +41,20 @@ const DmScout = () => {
         <a href={TRIAL_SCOUT} {...ext} className="btn-gold">Prova DM Scout gratis per 7 giorni <ArrowRight size={16} /></a>
       </ProductHero>
 
-      <section id="funzioni" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Dal report al verdetto" sub="Ogni funzione segue il lavoro vero di chi osserva: guardi, scrivi, confronti, decidi." />
+      <section id="funzioni" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Dal report <span className="text-cis-gold">al verdetto</span></>} sub="Ogni funzione segue il lavoro vero di chi osserva: guardi, scrivi, confronti, decidi." />
         <FeatureGrid items={DM_FEATURES} gold />
       </section>
 
       <section id="schermate" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Com'è fatto DM Scout" sub="Schermate prese dal prodotto in uso." />
+        <Heading title={<>Com'è fatto <span className="text-cis-gold">DM Scout</span></>} sub="Schermate prese dal prodotto in uso." />
         <Gallery shots={DMSHOTS} gold />
       </section>
 
-      <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+      <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           <div>
-            <Heading title="Un piano, tutto incluso" sub="IVA esclusa, 15% in meno pagando l'anno, 7 giorni gratis." />
+            <Heading title={<>Un piano, <span className="text-cis-gold">tutto incluso</span></>} sub="IVA esclusa, 15% in meno pagando l'anno, 7 giorni gratis." />
             <div className="mt-10 flex items-end gap-3">
               <Board text="€49" gold size="56px" label="€49 al mese" />
               <span className="text-[15px] text-cis-muted pb-1.5">al mese</span>

@@ -130,7 +130,7 @@ const Index = () => {
       {/* La settimana */}
       <section id="problemi" className="field py-28 md:py-36 border-t border-cis-line">
         <Heading
-          title="Una settimana normale in una società dilettantistica"
+          title={<>Una settimana normale in una <span className="text-cis-green">società dilettantistica</span></>}
           sub="I guai arrivano quasi sempre dalla carta: un comunicato non letto, una scadenza dimenticata, una quota segnata a matita."
         />
         <Halfway rows={WEEK} />
@@ -141,9 +141,9 @@ const Index = () => {
       </section>
 
       {/* Gli 11 ruoli */}
-      <section id="clubis" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+      <section id="clubis" className="field py-28 md:py-36 border-t border-cis-line">
         <Heading
-          title="Undici ruoli, come una formazione titolare"
+          title={<>Undici ruoli, come una <span className="text-cis-green">formazione titolare</span></>}
           sub="Ogni persona del club entra con il suo accesso e vede solo quello che le serve. Scegli un ruolo per vedere cosa fa."
         />
         <StartingEleven roles={ROLES} />
@@ -151,14 +151,14 @@ const Index = () => {
 
       {/* Schermate */}
       <section id="schermate" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Le schermate vere, non un mockup" sub="Sono prese dal club demo: quello che vedi qui è quello che usi." />
+        <Heading title={<>Le schermate vere, <span className="text-cis-green">non un mockup</span></>} sub="Sono prese dal club demo: quello che vedi qui è quello che usi." />
         <Gallery shots={CLUBSHOTS} />
       </section>
 
       {/* Scuole calcio */}
-      <section id="scuole-calcio" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+      <section id="scuole-calcio" className="field py-28 md:py-36 border-t border-cis-line">
         <Heading
-          title="Per la scuola calcio: meno conti a mano, genitori che sanno tutto"
+          title={<>Per la scuola calcio: meno conti a mano, <span className="text-cis-green">genitori che sanno tutto</span></>}
           sub="Chi guida una scuola calcio fa il presidente, il segretario e il contabile insieme, spesso la sera dopo il lavoro. ClubIS toglie la parte di carte."
         />
         <div className="mt-14 grid lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] gap-14 lg:gap-20">
@@ -187,16 +187,16 @@ const Index = () => {
 
       {/* Come si parte */}
       <section id="come-si-parte" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Operativi in un pomeriggio" />
+        <Heading title={<>Operativi <span className="text-cis-green">in un pomeriggio</span></>} />
         <Steps steps={START_STEPS} />
       </section>
 
       {/* DM Scout */}
-      <section id="dmscout" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+      <section id="dmscout" className="field py-28 md:py-36 border-t border-cis-line">
         <div className="grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] gap-12 lg:gap-16 items-center">
           <div>
             <img src={logoDmscout} alt="DM Scout" style={{ height: 52, width: "auto" }} draggable={false} />
-            <h2 className="display-l text-cis-white mt-8">Fai scouting? I tuoi report in un database solo</h2>
+            <h2 className="display-l text-cis-white mt-8">Fai scouting? I tuoi report <span className="text-cis-gold">in un database solo</span></h2>
             <p className="lead mt-6">
               DM Scout è per scout, agenti e direttori sportivi. Carichi un report in PDF, DOCX o TXT e diventa una scheda con radar
               a 6 assi, confronto fino a 6 giocatori e mappa delle osservazioni. Si collega a ClubIS.
@@ -215,7 +215,7 @@ const Index = () => {
       {/* Prezzi */}
       <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line">
         <Heading
-          title="Prezzi chiari, IVA esclusa"
+          title={<>Prezzi chiari, <span className="text-cis-green">IVA esclusa</span></>}
           sub="Nessun costo di attivazione, 7 giorni gratis su tutti i prodotti, disdici quando vuoi. Pagando l'anno ClubIS e DM Scout costano il 15% in meno."
         />
         <div className="mt-16 grid lg:grid-cols-3 border-t-2" style={{ borderColor: "var(--c-chalk)" }}>
@@ -251,8 +251,8 @@ const Index = () => {
       </section>
 
       {/* Domande */}
-      <section id="faq" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Prima di provarlo" />
+      <section id="faq" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Prima di <span className="text-cis-green">provarlo</span></>} />
         <Faq items={FAQS} />
       </section>
 

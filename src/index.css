@@ -30,7 +30,7 @@
     --c-dark: #0d0f0d;
     --c-card: #111311;
     --c-border: #262a26;
-    --c-chalk: rgba(244, 244, 238, 0.82);
+    --c-chalk: rgba(200, 240, 0, 0.78);
     --c-green: #c8f000;
     --c-gold: #ffb300;
     --c-white: #f4f4ee;
@@ -191,10 +191,9 @@
   .floodlit::before {
     content: '';
     position: absolute; z-index: -1;
-    left: 50%; top: -38%;
-    width: 140%; height: 130%;
-    transform: translateX(-50%);
-    background: radial-gradient(ellipse 50% 60% at 50% 0%, rgba(255, 252, 230, 0.13), rgba(255, 252, 230, 0.04) 55%, transparent 75%);
+    left: 10%; right: 10%; top: -12%; bottom: 20%;
+    background: radial-gradient(closest-side, rgba(255, 252, 230, 0.10), rgba(255, 252, 230, 0.03) 60%, transparent);
+    filter: blur(24px);
     pointer-events: none;
   }
   .screen {

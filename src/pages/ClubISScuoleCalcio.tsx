@@ -77,17 +77,17 @@ const ClubISScuoleCalcio = () => {
       </ProductHero>
 
       <section id="problemi" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Una stagione di scuola calcio, senza le serate perse" sub="Il problema non è che manca un software. È che le serate passano a fare i conti a mano e i genitori non sanno mai niente." />
+        <Heading title={<>Una stagione di scuola calcio, <span className="text-cis-green">senza le serate perse</span></>} sub="Il problema non è che manca un software. È che le serate passano a fare i conti a mano e i genitori non sanno mai niente." />
         <Halfway rows={SEASON} />
       </section>
 
-      <section id="funzioni" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Tutto quello che serve a chi guida la scuola calcio" sub="Presidenti e dirigenti, spesso volontari e spesso genitori anche loro: uno strumento che toglie lavoro invece di aggiungerne." />
+      <section id="funzioni" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Tutto quello che serve a <span className="text-cis-green">chi guida la scuola calcio</span></>} sub="Presidenti e dirigenti, spesso volontari e spesso genitori anche loro: uno strumento che toglie lavoro invece di aggiungerne." />
         <FeatureGrid items={SCUOLA_CALCIO_FEATURES} />
       </section>
 
       <section id="famiglie" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Un'app che dice a un genitore solo quello che gli serve" />
+        <Heading title={<>Un'app che dice a un genitore <span className="text-cis-green">solo quello che gli serve</span></>} />
         <ul className="mt-14 grid sm:grid-cols-2 gap-x-10 gap-y-12 max-w-[1040px]">
           {SCUOLA_CALCIO_FAMILY_POINTS.map((f) => (
             <li key={f.title} className="fade-up border-t-2 pt-5" style={{ borderColor: "var(--c-chalk)" }}>
@@ -99,9 +99,9 @@ const ClubISScuoleCalcio = () => {
         </ul>
       </section>
 
-      <section id="pagamenti" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+      <section id="pagamenti" className="field py-28 md:py-36 border-t border-cis-line">
         <div className="grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] gap-12 lg:gap-20 items-start">
-          <Heading title="Dove vanno i soldi delle rette" />
+          <Heading title={<>Dove vanno <span className="text-cis-green">i soldi delle rette</span></>} />
           <div className="max-w-[60ch]">
             <p className="flex items-start gap-4 text-[18px] leading-relaxed text-cis-white">
               <ShieldCheck size={24} className="text-cis-green shrink-0 mt-1" strokeWidth={1.75} />
@@ -116,12 +116,12 @@ const ClubISScuoleCalcio = () => {
       </section>
 
       <section id="schermate" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="La stessa piattaforma ClubIS" sub="Ogni schermata è presa dal prodotto in uso, con i dati del club demo." />
+        <Heading title={<>La stessa piattaforma <span className="text-cis-green">ClubIS</span></>} sub="Ogni schermata è presa dal prodotto in uso, con i dati del club demo." />
         <Gallery shots={CLUBSHOTS} />
       </section>
 
-      <section id="prezzi-scuole-calcio" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Un prezzo semplice" sub="IVA esclusa, nessun costo di attivazione, 7 giorni gratis senza carta." />
+      <section id="prezzi-scuole-calcio" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Un prezzo <span className="text-cis-green">semplice</span></>} sub="IVA esclusa, nessun costo di attivazione, 7 giorni gratis senza carta." />
         <div className="mt-16 grid md:grid-cols-2 max-w-[1040px] border-t-2" style={{ borderColor: "var(--c-chalk)" }}>
           {[
             { name: "Mensile", tag: "Disattivabile quando vuoi", price: "€30", per: "al mese", href: `${TRIAL_SCUOLA}&ciclo=mensile`, note: "" },
@@ -143,7 +143,7 @@ const ClubISScuoleCalcio = () => {
       </section>
 
       <section id="come-si-parte" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Operativi in un pomeriggio" />
+        <Heading title={<>Operativi <span className="text-cis-green">in un pomeriggio</span></>} />
         <Steps steps={START_STEPS} />
       </section>
 

@@ -254,4 +254,92 @@ export const ARTICLES: Article[] = [
       </>
     ),
   },
+  {
+    slug: "gestionale-scuola-calcio-cosa-deve-fare",
+    title: "Gestionale per scuola calcio: cosa deve fare davvero e quanto costa",
+    description: "Iscrizioni, rette a rate, quietanze per il 730, certificati medici e app per i genitori: cosa chiedere a un gestionale per scuola calcio prima di sceglierlo, con i prezzi di ClubIS per Scuole Calcio.",
+    publishDate: "2026-12-05",
+    readingMinutes: 5,
+    ctaHref: "/clubis-scuole-calcio",
+    ctaLabel: "Scopri ClubIS per Scuole Calcio",
+    body: (
+      <>
+        <P>Una scuola calcio di solito la manda avanti un gruppo piccolo di persone che ha già un altro lavoro. Le iscrizioni arrivano a settembre tutte insieme, le rette si incassano un po' in contanti e un po' con bonifico, e a marzo i genitori chiedono la ricevuta per il 730. Un gestionale serve se toglie lavoro in questi tre momenti. Se aggiunge un altro posto dove inserire dati, non serve.</P>
+
+        <H2>Iscrizioni e anagrafica</H2>
+        <P>La prima cosa da controllare è come entrano i ragazzi nel sistema. Se la scuola ha già un foglio Excel con nomi, date di nascita e contatti dei genitori, il gestionale deve poterlo importare. In ClubIS la rosa si importa da un file CSV, che qualsiasi foglio Excel sa esportare, quindi non si riparte da zero.</P>
+
+        <H2>Rette, rate e solleciti</H2>
+        <P>Qui si perde più tempo. Le domande da fare sono semplici: posso dividere la quota in rate? Il genitore riceve un promemoria senza che lo chiami io? Vedo in una schermata chi è in regola e chi no? ClubIS gestisce piani di pagamento da 2 a 12 rate, manda i promemoria e permette al genitore di pagare dal telefono. Sui pagamenti online c'è una commissione dell'1,5% e i soldi vanno direttamente sul conto della società.</P>
+
+        <H2>Quietanze per la detrazione 730</H2>
+        <P>Se ogni pagamento genera la sua ricevuta nel momento in cui avviene, a marzo non c'è niente da ricostruire. È il punto da verificare con più attenzione, perché è quello che a fine stagione costa più serate. Per i requisiti fiscali aggiornati della detrazione resta il riferimento del commercialista. Ne parliamo più a fondo nella guida su <a href="/risorse/quote-rette-scuola-calcio-quietanze-730" style={{ color: "var(--c-green)" }}>rette e quietanze 730</a>.</P>
+
+        <H2>Certificati medici</H2>
+        <P>Un ragazzo con il certificato scaduto non dovrebbe scendere in campo, nemmeno in allenamento. Il gestionale deve avvisare prima della scadenza, non il giorno dopo. ClubIS manda l'avviso a 30 giorni, a 7 giorni e il giorno stesso.</P>
+
+        <H2>I genitori</H2>
+        <P>Le famiglie in ClubIS hanno un'app loro: vedono il profilo del figlio, le comunicazioni della sua categoria e i pagamenti. Ogni genitore vede solo i dati di suo figlio.</P>
+
+        <H2>Quanto costa</H2>
+        <P>ClubIS per Scuole Calcio costa €30 al mese, oppure €300 per la stagione da agosto a giugno, IVA esclusa. Non ci sono costi di attivazione. La prova dura 7 giorni e non chiede la carta di credito, quindi alla fine della prova non parte nessun addebito.</P>
+
+        <H2>Domande frequenti</H2>
+        <P><strong>Serve un computer o basta il telefono?</strong><br/>Basta il telefono. Ogni persona vede solo la dashboard del suo ruolo.</P>
+        <P><strong>E se la scuola calcio fa parte di una società con la prima squadra?</strong><br/>In quel caso conviene guardare <a href="/clubis" style={{ color: "var(--c-green)" }}>ClubIS per società</a>, che a €50 al mese gestisce sia la prima squadra sia il settore giovanile.</P>
+      </>
+    ),
+  },
+  {
+    slug: "certificati-medici-scadenza-societa-calcio",
+    title: "Certificati medici in una società di calcio: come non scoprire una scadenza il giorno della partita",
+    description: "Perché i certificati medici scadono sempre nel momento sbagliato, come tenerli sotto controllo senza un foglio Excel e cosa fa ClubIS con gli avvisi a 30, 7 e 0 giorni.",
+    publishDate: "2026-12-05",
+    readingMinutes: 4,
+    body: (
+      <>
+        <P>In una società con quattro o cinque squadre i certificati medici sono qualche centinaio, ognuno con la sua data. Non scadono tutti a settembre: chi ha fatto la visita a gennaio scade a gennaio, chi si è tesserato a novembre scade a novembre. Per questo il controllo fatto una volta a inizio stagione non basta.</P>
+
+        <H2>Il problema non è la scadenza, è chi se ne accorge</H2>
+        <P>Di solito il certificato scaduto lo scopre qualcuno all'ultimo momento: il dirigente che prepara la distinta, l'allenatore che chiede perché un ragazzo non è tra i disponibili, oppure nessuno. Un giocatore con il certificato scaduto non dovrebbe allenarsi né giocare, e la responsabilità ricade sulla società.</P>
+
+        <H2>Perché il foglio Excel non regge</H2>
+        <P>Un foglio con la colonna "scadenza" funziona finché qualcuno lo apre ogni settimana e lo ordina per data. Il giorno in cui il segretario ha da fare, nessuno lo apre. Il foglio non manda avvisi, e quasi sempre ne esiste più di una copia.</P>
+
+        <H2>Cosa serve davvero</H2>
+        <UL>
+          <li>Una data di scadenza per ogni tesserato, in un posto solo.</li>
+          <li>Un avviso che arriva prima, con abbastanza margine per prenotare la visita.</li>
+          <li>La possibilità di vedere a colpo d'occhio chi non è in regola, squadra per squadra.</li>
+        </UL>
+        <P>In ClubIS ogni certificato ha la sua scadenza e la società riceve l'avviso a 30 giorni, a 7 giorni e il giorno stesso. Così la visita si prenota con calma, e non il venerdì sera prima della partita.</P>
+
+        <H2>Domande frequenti</H2>
+        <P><strong>Il medico della società può vedere i certificati?</strong><br/>Sì, il medico ha la sua dashboard. Gli altri ruoli vedono solo quello che serve al loro lavoro.</P>
+        <P><strong>Come si caricano i dati la prima volta?</strong><br/>La rosa si importa da un file CSV esportato da Excel. Dopo si aggiornano le date man mano che arrivano le nuove visite.</P>
+      </>
+    ),
+  },
+  {
+    slug: "squalificati-distinta-gara-calcio-dilettanti",
+    title: "Squalificati e diffidati: come evitare di schierare un giocatore che non può giocare",
+    description: "Ogni settimana il comunicato ufficiale porta squalifiche e diffide. Come incrociarle con la rosa senza errori prima della distinta gara, e come lo fa ClubIS partendo dal testo del C.U.",
+    publishDate: "2026-12-05",
+    readingMinutes: 4,
+    body: (
+      <>
+        <P>Il comunicato ufficiale esce, qualcuno lo legge, cerca i nomi della propria squadra e li segna da qualche parte. Se quel qualcuno salta una settimana, o legge in fretta, un giocatore squalificato può finire in distinta. Schierare un giocatore in posizione irregolare può costare la partita a tavolino, oltre alle sanzioni.</P>
+
+        <H2>Dove nasce l'errore</H2>
+        <P>Le informazioni stanno in tre posti diversi: il comunicato, la rosa e la testa di chi prepara la distinta. Le diffide si sommano nel tempo, e la squalifica per somma di ammonizioni arriva quando nessuno se la ricorda. Con più squadre e più comunicati da leggere, il rischio cresce.</P>
+
+        <H2>Un controllo in un posto solo</H2>
+        <P>In ClubIS il segretario incolla il testo del comunicato ufficiale e il sistema riconosce squalifiche e ammonizioni dei giocatori della società, aggiornando la rosa. La pagina delle disponibilità mostra chi può giocare e chi no, e la distinta parte da lì.</P>
+        <P>ClubIS non è collegato al portale della FIGC: lavora sul testo dei comunicati e sul PDF del calendario che la società scarica già. Per approfondire la lettura dei comunicati c'è la guida <a href="/risorse/comunicato-ufficiale-figc-guida" style={{ color: "var(--c-green)" }}>Comunicati Ufficiali FIGC: come leggerli</a>.</P>
+
+        <H2>Domande frequenti</H2>
+        <P><strong>Quanto costa?</strong><br/>ClubIS costa €50 al mese per una società, IVA esclusa, con 7 giorni di prova senza carta di credito.</P>
+      </>
+    ),
+  },
 ];

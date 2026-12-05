@@ -15,6 +15,22 @@ import Resources from "./pages/Resources.tsx";
 import ArticlePage from "./pages/ArticlePage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
+export const AppRoutes = () => (
+  <Routes>
+    <Route path="/" element={<Index />} />
+    <Route path="/clubis" element={<ClubIS />} />
+    <Route path="/clubis-scuole-calcio" element={<ClubISScuoleCalcio />} />
+    <Route path="/dmscout" element={<DmScout />} />
+    <Route path="/privacy" element={<PrivacyPolicy />} />
+    <Route path="/termini" element={<TermsOfService />} />
+    <Route path="/cookie" element={<CookiePolicy />} />
+    <Route path="/risorse" element={<Resources />} />
+    <Route path="/risorse/:slug" element={<ArticlePage />} />
+    {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+    <Route path="*" element={<NotFound />} />
+  </Routes>
+);
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -24,19 +40,7 @@ const App = () => (
       <Sonner />
       <Analytics />
       <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/clubis" element={<ClubIS />} />
-          <Route path="/clubis-scuole-calcio" element={<ClubISScuoleCalcio />} />
-          <Route path="/dmscout" element={<DmScout />} />
-          <Route path="/privacy" element={<PrivacyPolicy />} />
-          <Route path="/termini" element={<TermsOfService />} />
-          <Route path="/cookie" element={<CookiePolicy />} />
-          <Route path="/risorse" element={<Resources />} />
-          <Route path="/risorse/:slug" element={<ArticlePage />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+        <AppRoutes />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

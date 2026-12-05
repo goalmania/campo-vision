@@ -38,6 +38,12 @@ const PLANS = [
   },
 ];
 
+const FAQ_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
 const ClubIS = () => {
   useFadeUp();
   useDocumentMeta({ title: TITLE, description: DESCRIPTION, canonical: CANONICAL });
@@ -49,6 +55,7 @@ const ClubIS = () => {
       { "@type": "ListItem", position: 2, name: "ClubIS", item: CANONICAL },
     ],
   });
+  useJsonLd(FAQ_LD);
 
   return (
     <PitchPage>
@@ -68,22 +75,22 @@ const ClubIS = () => {
       </ProductHero>
 
       <section id="problemi" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Cosa cambia nella settimana del club" sub="Gli stessi cinque momenti che oggi costano punti, multe e serate." />
+        <Heading title={<>Cosa cambia nella <span className="text-cis-green">settimana del club</span></>} sub="Gli stessi cinque momenti che oggi costano punti, multe e serate." />
         <Halfway rows={WEEK} />
       </section>
 
-      <section id="ruoli" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Undici ruoli, una dashboard ciascuno" sub="Ogni ruolo vede solo le funzioni che gli servono. Scegli un ruolo per l'elenco completo e il video della sua dashboard." />
+      <section id="ruoli" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Undici ruoli, <span className="text-cis-green">una dashboard ciascuno</span></>} sub="Ogni ruolo vede solo le funzioni che gli servono. Scegli un ruolo per l'elenco completo e il video della sua dashboard." />
         <StartingEleven roles={ROLES} />
       </section>
 
       <section id="schermate" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Com'è fatto ClubIS" sub="Ogni schermata è presa dal prodotto in uso, con i dati del club demo." />
+        <Heading title={<>Com'è fatto <span className="text-cis-green">ClubIS</span></>} sub="Ogni schermata è presa dal prodotto in uso, con i dati del club demo." />
         <Gallery shots={CLUBSHOTS} />
       </section>
 
-      <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Un piano, tutto sbloccato" sub="Cambia solo il numero di società che gestisci nello stesso account. IVA esclusa, 15% in meno pagando l'anno, nessun costo di attivazione." />
+      <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Un piano, <span className="text-cis-green">tutto sbloccato</span></>} sub="Cambia solo il numero di società che gestisci nello stesso account. IVA esclusa, 15% in meno pagando l'anno, nessun costo di attivazione." />
         <div className="mt-16 grid lg:grid-cols-3 border-t-2" style={{ borderColor: "var(--c-chalk)" }}>
           {PLANS.map((p, i) => (
             <div key={p.name} className={`fade-up py-10 lg:py-12 flex flex-col ${i > 0 ? "border-t lg:border-t-0 lg:border-l-2 border-cis-line lg:pl-10" : ""} ${i < 2 ? "lg:pr-10" : ""}`} style={i > 0 ? { borderLeftColor: "var(--c-chalk)" } : undefined}>
@@ -101,12 +108,12 @@ const ClubIS = () => {
       </section>
 
       <section id="come-si-parte" className="field py-28 md:py-36 border-t border-cis-line">
-        <Heading title="Operativi in un pomeriggio" />
+        <Heading title={<>Operativi <span className="text-cis-green">in un pomeriggio</span></>} />
         <Steps steps={START_STEPS} />
       </section>
 
-      <section id="faq" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
-        <Heading title="Prima di provarlo" />
+      <section id="faq" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title={<>Prima di <span className="text-cis-green">provarlo</span></>} />
         <Faq items={FAQS} />
       </section>
 
