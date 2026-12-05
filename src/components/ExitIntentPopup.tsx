@@ -25,7 +25,7 @@ export default function ExitIntentPopup({ source }: ExitIntentPopupProps) {
         <div className="mb-1">
           <span className="badge-gold">Aspetta</span>
           <DialogTitle
-            className="font-display font-black uppercase text-cis-white mt-3"
+            className="font-display font-semibold text-cis-white mt-3"
             style={{ fontSize: "1.6rem", lineHeight: 1 }}
           >
             Prima di andare via, parliamone.

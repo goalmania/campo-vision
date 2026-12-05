@@ -72,7 +72,7 @@ export default function DemoRequestForm({ source, onSuccess, className = "" }: D
 
       <div className="grid sm:grid-cols-2 gap-4">
         <div className="flex flex-col gap-1.5">
-          <label htmlFor={`${source}-nome`} className="font-display font-bold text-[11px] uppercase tracking-[0.12em] text-cis-muted">
+          <label htmlFor={`${source}-nome`} className="font-display font-semibold text-[11px] tracking-[0.12em] text-cis-muted">
             Nome
           </label>
           <input
@@ -86,7 +86,7 @@ export default function DemoRequestForm({ source, onSuccess, className = "" }: D
         </div>
 
         <div className="flex flex-col gap-1.5">
-          <label htmlFor={`${source}-societa`} className="font-display font-bold text-[11px] uppercase tracking-[0.12em] text-cis-muted">
+          <label htmlFor={`${source}-societa`} className="font-display font-semibold text-[11px] tracking-[0.12em] text-cis-muted">
             Società
           </label>
           <input
@@ -102,7 +102,7 @@ export default function DemoRequestForm({ source, onSuccess, className = "" }: D
 
       <div className="grid sm:grid-cols-2 gap-4">
         <div className="flex flex-col gap-1.5">
-          <label htmlFor={`${source}-email`} className="font-display font-bold text-[11px] uppercase tracking-[0.12em] text-cis-muted">
+          <label htmlFor={`${source}-email`} className="font-display font-semibold text-[11px] tracking-[0.12em] text-cis-muted">
             Email
           </label>
           <input
@@ -116,7 +116,7 @@ export default function DemoRequestForm({ source, onSuccess, className = "" }: D
         </div>
 
         <div className="flex flex-col gap-1.5">
-          <label htmlFor={`${source}-telefono`} className="font-display font-bold text-[11px] uppercase tracking-[0.12em] text-cis-muted">
+          <label htmlFor={`${source}-telefono`} className="font-display font-semibold text-[11px] tracking-[0.12em] text-cis-muted">
             Telefono <span className="normal-case text-cis-muted/60">(facoltativo)</span>
           </label>
           <input

@@ -50,11 +50,11 @@ const ClubIS = () => {
             <span className="badge-green">Per società strutturate</span>
           </div>
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white"
+            className="fade-up font-display font-semibold text-cis-white"
             data-delay="80"
             style={{ fontSize: "clamp(2.4rem, 6.5vw, 5.2rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
           >
-            Tutte le funzionalità di ClubIS, dashboard per dashboard.
+            Tutte le funzionalità di ClubIS, dashboard per dashboard
           </h1>
           <p className="fade-up mt-7 font-body text-cis-muted text-[1.1rem] max-w-2xl" data-delay="160">
             ClubIS sostituisce fogli Excel, chat WhatsApp e PDF sparsi con un'unica piattaforma condivisa tra
@@ -86,7 +86,7 @@ const ClubIS = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Schermate reali"
-            title={<span>Com'è fatto ClubIS.</span>}
+            title={<span>Com'è fatto ClubIS</span>}
             sub="Ogni schermata è presa dal prodotto in uso, non un mockup."
           />
           <div className="mt-16 fade-up">
@@ -100,7 +100,7 @@ const ClubIS = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Dashboard per ruolo"
-            title={<span>11 ruoli. Una dashboard ciascuno.</span>}
+            title={<span>11 ruoli. Una dashboard ciascuno</span>}
             sub="Ogni ruolo vede solo le funzioni che gli servono. Apri ogni card per i dettagli."
           />
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
@@ -113,22 +113,18 @@ const ClubIS = () => {
 
       {/* CTA */}
       <section className="relative py-28 md:py-36 border-b border-cis-line overflow-hidden">
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse 50% 60% at 50% 50%, rgba(200,240,0,0.08), transparent 70%)" }}
-        />
         <div className="relative max-w-3xl mx-auto px-6 md:px-10 text-center">
-          <div className="fade-up"><Tag>Pronti?</Tag></div>
+          <div className="fade-up"><Tag>Prova gratuita</Tag></div>
           <h2
-            className="fade-up font-display font-black text-cis-white uppercase mt-6"
+            className="fade-up font-display font-semibold text-cis-white mt-6"
             data-delay="80"
             style={{ fontSize: "clamp(2.2rem, 6vw, 4rem)", lineHeight: 0.95 }}
           >
-            Porta la tua società al livello successivo.
+            Provalo sulla tua società per 7 giorni
           </h2>
           <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-3" data-delay="180">
             <a href="https://clubis.it/registrati?piano=pro" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Prova ClubIS — 7 giorni <ArrowRight size={15} />
+              Prova ClubIS gratis <ArrowRight size={15} />
             </a>
             <DemoRequestDialog source="footer-clubis">
               <button type="button" className="btn-outline">Richiedi una demo</button>
@@ -147,7 +143,7 @@ const ClubIS = () => {
             <a href="/"><Logo /></a>
             <div className="flex flex-wrap items-center gap-7">
               <a href="/clubis" className="nav-link active">ClubIS</a>
-              <a href="/clubis-scuole-calcio" className="nav-link">Scuole Calcio</a>
+              <a href="/clubis-scuole-calcio" className="nav-link">Scuole calcio</a>
               <a href="/dmscout" className="nav-link">DM Scout</a>
               <a href="/risorse" className="nav-link">Risorse</a>
               <a href="/#prezzi" className="nav-link">Prezzi</a>
@@ -156,7 +152,7 @@ const ClubIS = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>

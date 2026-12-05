@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useFadeUp } from "@/hooks/useFadeUp";
 import { scrollToSection } from "@/lib/scrollToSection";
@@ -8,10 +8,6 @@ import DemoRequestDialog from "@/components/DemoRequestDialog";
 import DemoRequestForm from "@/components/DemoRequestForm";
 import ExitIntentPopup from "@/components/ExitIntentPopup";
 
-/* Lazy-loaded: three.js is the single largest dependency in the bundle.
-   Splitting it into its own chunk lets the hero text/CTAs hydrate and become
-   interactive without waiting for the 3D background to download and parse. */
-const PitchCanvas = lazy(() => import("@/components/PitchCanvas"));
 import logoClubis from "@/assets/logo-clubis.webp";
 import logoDmscout from "@/assets/logo-dmscout.webp";
 import shotDashboard from "@/assets/dmscout-dashboard.webp";
@@ -55,7 +51,7 @@ export const SectionTitle = ({
   <div className={align === "center" ? "text-center" : ""}>
     <div className="fade-up"><Tag>{tag}</Tag></div>
     <h2
-      className="fade-up font-display font-black text-cis-white uppercase mt-5"
+      className="fade-up font-display font-semibold text-cis-white mt-5"
       data-delay="80"
       style={{ fontSize: "clamp(40px, 6vw, 5.5rem)", lineHeight: 0.92, letterSpacing: "-0.01em" }}
     >
@@ -238,13 +234,13 @@ export const CLUBSHOTS = [
   { src: clubPresidenza, label: "Presidenza", desc: "Riepilogo esecutivo del presidente: setup, scadenze FIGC critiche e azioni rapide finanziarie con organigrammi e sponsor a portata di click." },
   { src: clubSegreteria, label: "Segreteria", desc: "Hub operativo del segretario: anagrafica, contabilità, FIGC, documenti, comunicazioni e settore giovanile in un'unica vista a colonne." },
   { src: clubKpi, label: "KPI & FIGC", desc: "Card KPI in tempo reale: tesserati, certificati in scadenza, quote arretrate, prossime partite e portafoglio FIGC con saldo stimato." },
-  { src: clubAzioni, label: "Azioni Rapide", desc: "Banner scadenze FIGC e azioni rapide raggruppate per area: nessun click sprecato per le operazioni quotidiane." },
+  { src: clubAzioni, label: "Azioni rapide", desc: "Banner scadenze FIGC e azioni rapide raggruppate per area: nessun click sprecato per le operazioni quotidiane." },
   { src: clubTeamManager, label: "Team Manager", desc: "Logistica squadra: convocazioni, trasferte, presenze, materiale. KPI sulla rosa attiva e sulle trasferte in programma." },
   { src: clubDisponibilita, label: "Disponibilità", desc: "Chi può giocare: stato in tempo reale di squalificati, diffidati, infortunati e certificati scaduti, con motivazioni e dettaglio per giocatore." },
-  { src: clubRosa, label: "Gestione Rosa", desc: "Rosa completa con filtri età, ruolo, piede, nazionalità, contratto e tipo tesseramento. KPI sintetici su tesserati e scadenze." },
-  { src: clubMercato, label: "Budget Mercato", desc: "Budget di mercato per stagione: assegnato dal presidente, totale acquisti e cessioni, saldo disponibile e trattative in corso." },
-  { src: clubTracker, label: "Tracker Movimenti", desc: "Monitoraggio completo delle operazioni: acquisti, cessioni, prestiti in/out e flusso finanziario di mercato per stagione." },
-  { src: clubBudget, label: "Budget Stagionale", desc: "Pianificazione finanziaria: tetto budget, uscite effettive, saldo previsto, % di consumo e riepilogo entrate/uscite previste vs effettive." },
+  { src: clubRosa, label: "Gestione rosa", desc: "Rosa completa con filtri età, ruolo, piede, nazionalità, contratto e tipo tesseramento. KPI sintetici su tesserati e scadenze." },
+  { src: clubMercato, label: "Budget mercato", desc: "Budget di mercato per stagione: assegnato dal presidente, totale acquisti e cessioni, saldo disponibile e trattative in corso." },
+  { src: clubTracker, label: "Tracker movimenti", desc: "Monitoraggio completo delle operazioni: acquisti, cessioni, prestiti in/out e flusso finanziario di mercato per stagione." },
+  { src: clubBudget, label: "Budget stagionale", desc: "Pianificazione finanziaria: tetto budget, uscite effettive, saldo previsto, % di consumo e riepilogo entrate/uscite previste vs effettive." },
   { src: clubComunicati, label: "Comunicati FIGC", desc: "Incolla il testo del C.U. FIGC: il sistema estrae squalifiche e diffide e le applica automaticamente alla rosa." },
   { src: clubDocumenti, label: "Documenti", desc: "Libreria documenti per categoria (Riforma dello Sport, fiscali, tesseramenti, GDPR…) con template verificati e generazione 1-click." },
 ];
@@ -253,7 +249,7 @@ export const CLUBSHOTS = [
 export const DMSHOTS = [
   { src: shotDashboard, label: "Dashboard", desc: "Cruscotto scouting con KPI in tempo reale: giocatori totali, verdetti BUY, high potential, campionati monitorati." },
   { src: shotDatabase,  label: "Database",  desc: "Database giocatori filtrabile per ruolo, piede, età, tag, verdetto, ruolo tattico, campionato. Vista grid, list o mapping." },
-  { src: shotScheda,    label: "Scheda Giocatore", desc: "Scheda completa: anagrafica, posizione in campo, ruoli tattici con Fit Score % per modulo." },
+  { src: shotScheda,    label: "Scheda giocatore", desc: "Scheda completa: anagrafica, posizione in campo, ruoli tattici con Fit Score % per modulo." },
   { src: shotRadar,     label: "Radar & Skills", desc: "Radar a 6 assi (Tecnica, Tattica, Fisico, Mentalità, Decisioni, Potenziale) e valutazione a stelle." },
   { src: shotConfronto, label: "Confronto", desc: "Confronto fino a 6 giocatori sulle 100+ skills, evidenziando il vincitore di ogni metrica." },
   { src: shotAggiungi,  label: "AI Report", desc: "Carica un PDF / DOCX / TXT: l'AI genera la scheda completa e la salva nel database. Zero inserimento manuale." },
@@ -281,7 +277,7 @@ export const SCUOLA_CALCIO_FEATURES = [
     ],
   },
   {
-    icon: ClipboardList, title: "Iscrizioni Online",
+    icon: ClipboardList, title: "Iscrizioni online",
     desc: "Condividi un link, la famiglia compila, paga, è dentro. Zero moduli cartacei.",
     bullets: [
       "Modulo iscrizione condivisibile via link",
@@ -299,7 +295,7 @@ export const SCUOLA_CALCIO_FEATURES = [
     ],
   },
   {
-    icon: FileText, title: "Documenti Automatici",
+    icon: FileText, title: "Documenti automatici",
     desc: "Quietanze pronte per il 730 dei genitori, generate da sole ad ogni incasso. Rendiconti e budget con un click.",
     bullets: [
       "Quietanze e ricevute pronte per la detrazione fiscale",
@@ -442,39 +438,26 @@ const Index = () => {
         id="home"
         className="relative min-h-screen flex items-center pt-[60px] overflow-hidden"
       >
-        {/* 3D Pitch background */}
-        <div className="absolute inset-0">
-          <Suspense fallback={null}>
-            <PitchCanvas />
-          </Suspense>
-        </div>
-        <div className="absolute inset-0 bg-grid pointer-events-none opacity-60" />
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              "radial-gradient(ellipse 65% 55% at 50% 25%, rgba(200,240,0,0.10), transparent 70%), linear-gradient(to bottom, rgba(10,10,10,0.55), rgba(10,10,10,0.85))",
-          }}
-        />
 
-        <div className="relative max-w-7xl mx-auto px-6 md:px-10 py-24 w-full">
-          <div className="fade-up"><Tag>ClubIS — by DM Football Services</Tag></div>
+        <div className="relative max-w-7xl mx-auto px-6 md:px-10 py-24 w-full grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-12 lg:gap-16 items-center">
+          <div>
+          <div className="fade-up"><Tag>ClubIS e DM Scout, di DM Football Services</Tag></div>
           <h1
-            className="font-display font-black uppercase mt-7 fade-up"
+            className="font-display font-semibold mt-7 fade-up"
             data-delay="80"
-            aria-label="Il gestionale per società di calcio strutturate."
+            aria-label="Il gestionale per società di calcio strutturate"
             style={{
-              fontSize: "clamp(2.6rem, 8.5vw, 6.8rem)",
+              fontSize: "clamp(2.6rem, 5.6vw, 5.2rem)",
               lineHeight: 0.92,
               letterSpacing: "-0.015em",
             }}
           >
             <span className="block text-cis-white" aria-hidden="true">Il gestionale per</span>
-            <span className="block text-outline" aria-hidden="true">società di calcio</span>
-            <span className="block text-cis-green" aria-hidden="true">strutturate.</span>
+            <span className="block text-cis-white" aria-hidden="true">società di calcio</span>
+            <span className="block text-cis-green" aria-hidden="true">strutturate</span>
           </h1>
           <p className="fade-up mt-8 font-body text-cis-muted text-[1.1rem] max-w-[600px]" data-delay="160">
-            <span className="text-cis-white">ClubIS</span> è il gestionale completo per club con più ruoli e reparti da coordinare: presidenza, segreteria, area tecnica, mercato, medico, famiglie. Con <span className="text-cis-white">DM Scout</span> integrato per lo scouting professionale. Nati nel calcio italiano, fatti per chi lo vive davvero.
+            <span className="text-cis-white">ClubIS</span> è il gestionale completo per club con più ruoli e reparti da coordinare: presidenza, segreteria, area tecnica, mercato, medico, famiglie. Con <span className="text-cis-white">DM Scout</span> integrato per lo scouting professionale.
           </p>
           <div className="fade-up mt-10 flex flex-wrap gap-3" data-delay="240">
             <a href="#clubis" className="btn-primary">Scopri ClubIS <ArrowRight size={15} /></a>
@@ -482,20 +465,36 @@ const Index = () => {
           </div>
 
           {/* Stats */}
-          <div className="mt-20 fade-up grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 border-t border-cis-line pt-10" data-delay="320">
+          <div className="mt-12 fade-up grid grid-cols-3 gap-6 border-t border-cis-line pt-8" data-delay="320">
             {[
-              { v: "11", l: "Ruoli Dashboard" },
-              { v: "100+", l: "Funzionalità" },
-              { v: "2", l: "Prodotti Integrati" },
+              { v: "11", l: "Ruoli, ognuno con la sua dashboard" },
+              { v: "100+", l: "Funzioni" },
+              { v: "2", l: "Prodotti collegati" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-display font-black text-cis-green text-[2.6rem] leading-none">{s.v}</div>
-                <div className="font-display font-bold uppercase text-cis-muted text-[11px] mt-2" style={{ letterSpacing: "0.18em" }}>
+                <div className="font-display font-semibold text-cis-white text-[2.4rem] leading-none tabular-nums">{s.v}</div>
+                <div className="font-body text-cis-muted text-[13px] mt-2">
                   {s.l}
                 </div>
               </div>
             ))}
           </div>
+          </div>
+
+          {/* Product view: real ClubIS president dashboard */}
+          <figure className="fade-up" data-delay="200">
+            <div className="rounded-2xl border border-white/10 bg-cis-card p-2">
+              <img
+                src={clubPresidenza}
+                alt="Dashboard del presidente in ClubIS: scadenze, pagamenti, risultati e stato degli impianti"
+                className="w-full h-auto rounded-xl block"
+                width={1279}
+                height={626}
+                fetchPriority="high"
+              />
+            </div>
+            <figcaption className="mt-3 font-body text-sm text-cis-muted">La dashboard del presidente, con i dati del club demo</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -507,8 +506,8 @@ const Index = () => {
             <span className="badge-green">Per società strutturate</span>
           </div>
           <SectionTitle
-            tag="Gestionale per Società Strutturate"
-            title={<><span>Gestisci tutto il club.</span></>}
+            tag="Gestionale per società strutturate"
+            title={<><span>Gestisci tutto il club</span></>}
             sub="La piattaforma operativa completa per società di calcio strutturate di Eccellenza, Promozione, Serie D e settore giovanile multi-squadra."
           />
 
@@ -520,8 +519,8 @@ const Index = () => {
           {/* Roles — click to expand */}
           <div className="mt-28">
             <div className="fade-up"><Tag>Dashboard per ruolo</Tag></div>
-            <h3 className="fade-up font-display font-black text-cis-white uppercase mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
-              11 ruoli. Clicca per scoprire le funzioni.
+            <h3 className="fade-up font-display font-semibold text-cis-white mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
+              11 ruoli, una dashboard per ciascuno
             </h3>
             <p className="fade-up font-body text-cis-muted mt-4 max-w-2xl" data-delay="160">
               Ogni ruolo ha la sua dashboard con permessi e funzioni dedicate. Apri ogni card per vedere cosa può fare.
@@ -550,11 +549,11 @@ const Index = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="fade-up flex items-center gap-4 mb-6">
             <img src={logoClubis} alt="ClubIS" style={{ height: 46, width: "auto" }} className="select-none" draggable={false} />
-            <span className="badge-green">ClubIS per Scuole Calcio</span>
+            <span className="badge-green">ClubIS per scuole calcio</span>
           </div>
           <SectionTitle
-            tag="Gestionale per Scuole Calcio Giovanili"
-            title={<span>Tu pensi alla crescita dei tuoi ragazzi. A tutto il resto, ci pensa ClubIS.</span>}
+            tag="Gestionale per scuole calcio giovanili"
+            title={<span>Tu pensi alla crescita dei tuoi ragazzi. A tutto il resto, ci pensa ClubIS</span>}
             sub="La stessa piattaforma ClubIS, pensata per chi gestisce una scuola calcio giovanile: iscrizioni online, quote sempre visibili, quietanze pronte per il 730 e un'app dedicata alle famiglie. Da €30/mese o €300 a stagione."
           />
 
@@ -562,7 +561,7 @@ const Index = () => {
             {SCUOLA_CALCIO_FEATURES.map((f, i) => (
               <div key={f.title} className="card-cis fade-up p-6" data-delay={String((i % 3) * 60)}>
                 <f.icon size={22} className="text-cis-green" strokeWidth={1.6} />
-                <div className="font-display font-bold uppercase text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.08em" }}>
+                <div className="font-display font-semibold text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.01em" }}>
                   {f.title}
                 </div>
                 <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">{f.desc}</p>
@@ -581,15 +580,15 @@ const Index = () => {
           {/* Per le famiglie */}
           <div className="mt-24">
             <div className="fade-up"><Tag>Per le famiglie</Tag></div>
-            <h3 className="fade-up font-display font-black text-cis-white uppercase mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
-              Un'app che dice esattamente quello che serve a un genitore.
+            <h3 className="fade-up font-display font-semibold text-cis-white mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
+              Un'app che dice esattamente quello che serve a un genitore
             </h3>
             <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {SCUOLA_CALCIO_FAMILY_POINTS.map((f, i) => (
                 <div key={f.title} className="card-cis fade-up p-6 flex items-start gap-4" data-delay={String((i % 2) * 80)}>
                   <f.icon size={22} className="text-cis-green mt-1 flex-shrink-0" strokeWidth={1.6} />
                   <div>
-                    <div className="font-display font-bold uppercase text-cis-white text-[15px]" style={{ letterSpacing: "0.08em" }}>
+                    <div className="font-display font-semibold text-cis-white text-[15px]" style={{ letterSpacing: "0.01em" }}>
                       {f.title}
                     </div>
                     <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">{f.desc}</p>
@@ -617,7 +616,7 @@ const Index = () => {
             <span className="badge-gold">Per agenzie & scout</span>
           </div>
           <SectionTitle
-            tag="Piattaforma Scouting"
+            tag="Piattaforma di scouting"
             title="DM Scout"
             sub="Il software di scouting che gli scout professionisti usano davvero. AI, radar, confronto fino a 6 giocatori, mappa interattiva."
           />
@@ -625,8 +624,8 @@ const Index = () => {
           {/* DM Scout features grid */}
           <div className="mt-20">
             <div className="fade-up"><Tag>Cosa puoi fare</Tag></div>
-            <h3 className="fade-up font-display font-black text-cis-white uppercase mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
-              Lo scouting moderno, in un'unica piattaforma.
+            <h3 className="fade-up font-display font-semibold text-cis-white mt-5 text-3xl md:text-4xl" data-delay="80" style={{ letterSpacing: "-0.005em" }}>
+              Database, report e confronti per chi fa scouting
             </h3>
             <p className="fade-up font-body text-cis-muted mt-4 max-w-2xl" data-delay="160">
               Ogni funzione è pensata per il flusso reale di scout, agenti e direttori sportivi. Niente rumore, solo decisioni.
@@ -640,7 +639,7 @@ const Index = () => {
                   data-delay={String((i % 3) * 60)}
                 >
                   <f.icon size={22} className="text-cis-gold" strokeWidth={1.6} />
-                  <div className="font-display font-bold uppercase text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.08em" }}>
+                  <div className="font-display font-semibold text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.01em" }}>
                     {f.title}
                   </div>
                   <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">
@@ -680,35 +679,30 @@ const Index = () => {
 
       {/* ═══════════════ CTA FINALE ═══════════════ */}
       <section id="contatti" className="relative py-32 md:py-40 border-t border-cis-line overflow-hidden">
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse 50% 60% at 50% 50%, rgba(200,240,0,0.08), transparent 70%)" }}
-        />
         <div className="relative max-w-5xl mx-auto px-6 md:px-10 text-center">
-          <div className="fade-up"><Tag>Pronti?</Tag></div>
+          <div className="fade-up"><Tag>Prova gratuita</Tag></div>
           <h2
-            className="fade-up font-display font-black text-cis-white uppercase mt-6"
+            className="fade-up font-display font-semibold text-cis-white mt-6"
             data-delay="80"
             style={{ fontSize: "clamp(2.5rem, 7vw, 5.5rem)", lineHeight: 0.92, letterSpacing: "-0.01em" }}
           >
-            <span className="block">Pronto a portare</span>
-            <span className="block">il tuo club</span>
-            <span className="block text-cis-green">al livello successivo?</span>
+            <span className="block">Provalo sulla tua società</span>
+            <span className="block text-cis-green">per 7 giorni</span>
           </h2>
           <p className="fade-up font-body text-cis-muted mt-7 max-w-xl mx-auto text-[1.05rem]" data-delay="160">
-            Inizia con 7 giorni di prova gratuita. Nessuna carta di credito richiesta. Oppure scrivici subito: ti rispondiamo di persona, non un bot.
+            Nessuna carta di credito richiesta. Se preferisci parlarne prima, scrivici su WhatsApp: ti rispondiamo di persona.
           </p>
           <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-3" data-delay="240">
             <a href="https://clubis.it/registrati?piano=pro" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Prova ClubIS — 7 giorni <ArrowRight size={15} />
+              Prova ClubIS gratis <ArrowRight size={15} />
             </a>
-            <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="btn-gold">
+            <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="btn-outline">
               <MessageCircle size={15} /> Scrivici su WhatsApp
             </a>
-            <a href="https://dmscout.it" target="_blank" rel="noopener noreferrer" className="btn-outline">
-              Prova DM Scout — 7 giorni <ArrowRight size={15} />
-            </a>
           </div>
+          <a href="https://dmscout.it" target="_blank" rel="noopener noreferrer" className="fade-up mt-6 inline-block nav-link">
+            Fai scouting? Prova DM Scout per 7 giorni →
+          </a>
           <div className="fade-up mt-10 flex flex-col sm:flex-row items-center justify-center gap-x-8 gap-y-2 font-body text-sm" data-delay="320">
             <a href="mailto:info@dmfootballservices.it" className="text-cis-white hover:text-cis-green underline underline-offset-4">
               info@dmfootballservices.it
@@ -720,7 +714,7 @@ const Index = () => {
           </div>
 
           <div className="fade-up mt-16 max-w-lg mx-auto card-cis p-7 md:p-9 text-left" data-delay="380">
-            <p className="font-display font-bold text-[11px] uppercase tracking-[0.14em] text-cis-muted text-center mb-6">
+            <p className="font-display font-semibold text-[11px] tracking-[0.14em] text-cis-muted text-center mb-6">
               Oppure lascia i tuoi contatti, ti richiamiamo noi
             </p>
             <DemoRequestForm source="contatti-inline" />
@@ -735,7 +729,7 @@ const Index = () => {
             <Logo />
             <div className="flex flex-wrap items-center gap-7">
               <a href="#clubis" className="nav-link">ClubIS</a>
-              <a href="/clubis-scuole-calcio" className="nav-link">Scuole Calcio</a>
+              <a href="/clubis-scuole-calcio" className="nav-link">Scuole calcio</a>
               <a href="#dmscout" className="nav-link">DM Scout</a>
               <a href="/risorse" className="nav-link">Risorse</a>
               <a href="#prezzi" className="nav-link">Prezzi</a>
@@ -744,7 +738,7 @@ const Index = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>
@@ -828,8 +822,8 @@ export function SmartVideo({ src, className }: { src: string; className?: string
         <button
           type="button"
           onClick={unlock}
-          className="absolute bottom-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cis-black/85 border border-cis-line text-cis-white text-[11px] font-display font-bold uppercase backdrop-blur-sm hover:border-cis-green hover:text-cis-green transition-colors"
-          style={{ letterSpacing: "0.1em" }}
+          className="absolute bottom-3 right-3 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cis-black/85 border border-cis-line text-cis-white text-[11px] font-display font-semibold backdrop-blur-sm hover:border-cis-green hover:text-cis-green transition-colors"
+          style={{ letterSpacing: "0.01em" }}
         >
           <Volume2 size={13} /> Attiva audio
         </button>
@@ -878,7 +872,7 @@ export function RoleCard({ role, delay, compact }: { role: Role; delay: number; 
         <role.icon size={24} className="text-cis-green mt-0.5 flex-shrink-0" strokeWidth={1.6} />
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between gap-2">
-            <div className="font-display font-bold uppercase text-cis-white text-[15px]" style={{ letterSpacing: "0.08em" }}>
+            <div className="font-display font-semibold text-cis-white text-[15px]" style={{ letterSpacing: "0.01em" }}>
               {role.name}
             </div>
             <ChevronDown
@@ -902,7 +896,7 @@ export function RoleCard({ role, delay, compact }: { role: Role; delay: number; 
           {open && (
             <div className="mt-4 mb-5">
               <SmartVideo src={role.video} />
-              <div className="font-body text-[11px] text-cis-muted mt-2 uppercase tracking-wide">
+              <div className="font-body text-[11px] text-cis-muted mt-2 tracking-normal">
                 Dashboard {role.name} in azione
               </div>
             </div>
@@ -910,14 +904,14 @@ export function RoleCard({ role, delay, compact }: { role: Role; delay: number; 
           {compact ? (
             <a
               href="/clubis"
-              className="font-display font-bold uppercase text-cis-green text-[11px] inline-flex items-center gap-2 hover:underline"
-              style={{ letterSpacing: "0.1em" }}
+              className="font-display font-semibold text-cis-green text-[11px] inline-flex items-center gap-2 hover:underline"
+              style={{ letterSpacing: "0.01em" }}
             >
               Vedi tutte le funzioni di {role.name} <ArrowRight size={12} />
             </a>
           ) : (
             <>
-              <div className="font-display font-bold uppercase text-cis-green text-[10px] mt-3 mb-2.5" style={{ letterSpacing: "0.18em" }}>
+              <div className="font-display font-semibold text-cis-green text-[10px] mt-3 mb-2.5" style={{ letterSpacing: "0.01em" }}>
                 Funzioni incluse
               </div>
               <ul className="space-y-2">
@@ -955,12 +949,12 @@ export function ScreenshotGallery({
           <button
             key={s.label}
             onClick={() => setIdx(i)}
-            className={`font-display font-bold uppercase text-[11px] px-3 py-2 rounded-full transition-colors ${
+            className={`font-body font-medium text-[13px] px-3 py-2 rounded-full transition-colors ${
               i === idx
                 ? `${activeBg} text-cis-black`
                 : "text-cis-muted hover:text-cis-white"
             }`}
-            style={{ letterSpacing: "0.14em" }}
+            style={{ letterSpacing: "0.01em" }}
           >
             {s.label}
           </button>
@@ -995,7 +989,7 @@ function Pricing() {
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         <SectionTitle
           tag="Prezzi"
-          title="Piani semplici, senza sorprese."
+          title="Piani semplici, senza sorprese"
           sub="Nessun costo di attivazione. Cancellazione in qualsiasi momento. 7 giorni di prova gratuita su entrambi i prodotti."
           align="center"
         />
@@ -1003,7 +997,7 @@ function Pricing() {
         {/* Video panoramica prodotto */}
         <div className="fade-up mt-14 max-w-3xl mx-auto" data-delay="120">
           <ScrollVideo src="/videos/pricing.mp4" />
-          <div className="font-body text-[11px] text-cis-muted mt-2.5 text-center uppercase tracking-wide">
+          <div className="font-body text-[11px] text-cis-muted mt-2.5 text-center tracking-normal">
             ClubIS e DM Scout — il prodotto in 60 secondi
           </div>
         </div>
@@ -1013,19 +1007,19 @@ function Pricing() {
           <div className="inline-flex items-center gap-2 p-1 rounded-full border border-cis-line bg-cis-card">
             <button
               onClick={() => setAnnual(false)}
-              className={`px-5 py-2 rounded-full font-display font-bold uppercase text-[11px] transition-colors ${
+              className={`px-5 py-2 rounded-full font-body font-medium text-[13px] transition-colors ${
                 !annual ? "bg-cis-green text-cis-black" : "text-cis-muted hover:text-cis-white"
               }`}
-              style={{ letterSpacing: "0.14em" }}
+              style={{ letterSpacing: "0.01em" }}
             >
               Mensile
             </button>
             <button
               onClick={() => setAnnual(true)}
-              className={`px-5 py-2 rounded-full font-display font-bold uppercase text-[11px] transition-colors flex items-center gap-2 ${
+              className={`px-5 py-2 rounded-full font-body font-medium text-[13px] transition-colors flex items-center gap-2 ${
                 annual ? "bg-cis-green text-cis-black" : "text-cis-muted hover:text-cis-white"
               }`}
-              style={{ letterSpacing: "0.14em" }}
+              style={{ letterSpacing: "0.01em" }}
             >
               Annuale
               <span
@@ -1045,7 +1039,7 @@ function Pricing() {
         <div className="mt-16">
           <div className="fade-up flex items-center gap-3 mb-8">
             <img src={logoClubis} alt="ClubIS" style={{ height: 36, width: "auto" }} draggable={false} />
-            <span className="font-display font-bold text-cis-muted text-xs uppercase" style={{ letterSpacing: "0.18em" }}>— Piani per i Club</span>
+            <span className="font-display font-semibold text-cis-muted text-xs" style={{ letterSpacing: "0.01em" }}>— Piani per i Club</span>
           </div>
 
           <p className="fade-up font-body text-cis-muted text-sm mb-6 max-w-2xl">
@@ -1058,8 +1052,8 @@ function Pricing() {
               price={fmt(50)}
               annual={annual}
               variant="featured"
-              ribbon="Most Popular"
-              cta="Inizia Prova Gratuita"
+              ribbon="Consigliato"
+              cta="Inizia la prova gratuita"
               href="https://clubis.it/registrati?piano=starter"
               features={[
                 "Tutte le funzionalità sbloccate, nessun limite artificiale",
@@ -1082,7 +1076,7 @@ function Pricing() {
               price={fmt(100)}
               annual={annual}
               variant="default"
-              cta="Inizia Prova Gratuita"
+              cta="Inizia la prova gratuita"
               href="https://clubis.it/registrati?piano=pro"
               features={[
                 "Tutto ClubIS, più:",
@@ -1097,7 +1091,7 @@ function Pricing() {
               price={fmt(179)}
               annual={annual}
               variant="default"
-              cta="Inizia Prova Gratuita"
+              cta="Inizia la prova gratuita"
               href="https://clubis.it/registrati?piano=elite"
               features={[
                 "Tutto Multi-club, più:",
@@ -1115,22 +1109,22 @@ function Pricing() {
         <div className="mt-20">
           <div className="fade-up flex items-center gap-3 mb-5">
             <img src={logoClubis} alt="ClubIS" style={{ height: 36, width: "auto" }} draggable={false} />
-            <span className="badge-green">ClubIS per Scuole Calcio</span>
+            <span className="badge-green">ClubIS per scuole calcio</span>
           </div>
-          <h3 className="fade-up font-display font-black text-cis-white uppercase mb-8 text-2xl md:text-3xl" style={{ letterSpacing: "-0.005em" }}>
-            Il piano per chi gestisce una scuola calcio giovanile.
+          <h3 className="fade-up font-display font-semibold text-cis-white mb-8 text-2xl md:text-3xl" style={{ letterSpacing: "-0.005em" }}>
+            Il piano per chi gestisce una scuola calcio giovanile
           </h3>
 
           <div className="grid sm:grid-cols-2 gap-5 max-w-3xl">
             <div className="card-cis fade-up p-7 md:p-8 rounded-xl">
-              <div className="font-display font-black uppercase text-cis-white text-2xl" style={{ letterSpacing: "0.08em" }}>
+              <div className="font-display font-semibold text-cis-white text-2xl" style={{ letterSpacing: "0.01em" }}>
                 Mensile
               </div>
-              <div className="font-display font-bold uppercase text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.18em" }}>
+              <div className="font-display font-semibold text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.01em" }}>
                 Disattivabile quando vuoi
               </div>
               <div className="mt-5 flex items-baseline gap-2">
-                <span className="font-display font-black text-cis-green text-5xl leading-none">€30</span>
+                <span className="font-display font-semibold text-cis-green text-5xl leading-none">€30</span>
                 <span className="font-body text-cis-muted text-sm">/ mese</span>
               </div>
               <ul className="mt-6 space-y-2.5">
@@ -1155,19 +1149,19 @@ function Pricing() {
             </div>
             <div className="card-cis fade-up p-7 md:p-8 rounded-xl relative" data-delay="80" style={{ borderColor: "#c8f000" }}>
               <span
-                className="absolute -top-3 left-7 font-display font-black uppercase text-[10px] px-2.5 py-1 rounded"
-                style={{ background: "#c8f000", color: "#0a0a0a", letterSpacing: "0.18em" }}
+                className="absolute -top-3 left-7 font-display font-semibold text-[10px] px-2.5 py-1 rounded"
+                style={{ background: "#c8f000", color: "#0a0a0a", letterSpacing: "0.01em" }}
               >
                 -10%
               </span>
-              <div className="font-display font-black uppercase text-cis-white text-2xl" style={{ letterSpacing: "0.08em" }}>
+              <div className="font-display font-semibold text-cis-white text-2xl" style={{ letterSpacing: "0.01em" }}>
                 Stagionale
               </div>
-              <div className="font-display font-bold uppercase text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.18em" }}>
+              <div className="font-display font-semibold text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.01em" }}>
                 Agosto → Giugno, 11 mesi
               </div>
               <div className="mt-5 flex items-baseline gap-2">
-                <span className="font-display font-black text-cis-green text-5xl leading-none">€300</span>
+                <span className="font-display font-semibold text-cis-green text-5xl leading-none">€300</span>
                 <span className="font-body text-cis-muted text-sm">/ stagione</span>
               </div>
               <div className="font-body text-[12px] text-cis-muted mt-1.5">
@@ -1203,7 +1197,7 @@ function Pricing() {
         <div className="mt-20">
           <div className="fade-up flex items-center gap-3 mb-8">
             <img src={logoDmscout} alt="DM Scout" style={{ height: 44, width: "auto" }} draggable={false} />
-            <span className="font-display font-bold text-cis-muted text-xs uppercase" style={{ letterSpacing: "0.18em" }}>— Piano per agenzie & scout</span>
+            <span className="font-display font-semibold text-cis-muted text-xs" style={{ letterSpacing: "0.01em" }}>— Piano per agenzie & scout</span>
           </div>
 
           <div className="max-w-xl">
@@ -1214,7 +1208,7 @@ function Pricing() {
               annual={annual}
               variant="gold"
               ribbon="Tutto incluso"
-              cta="Inizia Prova Gratuita"
+              cta="Inizia la prova gratuita"
               href="https://dmscout.it"
               features={[
                 "Report giocatori illimitati",
@@ -1269,24 +1263,24 @@ function PlanCard({
     <div className={`card-cis ${isGold ? "gold" : ""} p-7 md:p-8 fade-up relative rounded-xl`} style={ringStyle}>
       {ribbon && (
         <span
-          className="absolute -top-3 left-7 font-display font-black uppercase text-[10px] px-2.5 py-1 rounded"
+          className="absolute -top-3 left-7 font-display font-semibold text-[10px] px-2.5 py-1 rounded"
           style={{
             background: isGold ? "#FFB300" : "#c8f000",
             color: "#0a0a0a",
-            letterSpacing: "0.18em",
+            letterSpacing: "0.01em",
           }}
         >
           {ribbon}
         </span>
       )}
-      <div className="font-display font-black uppercase text-cis-white text-2xl" style={{ letterSpacing: "0.08em" }}>
+      <div className="font-display font-semibold text-cis-white text-2xl" style={{ letterSpacing: "0.01em" }}>
         {name}
       </div>
-      <div className="font-display font-bold uppercase text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.18em" }}>
+      <div className="font-display font-semibold text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.01em" }}>
         {tagline}
       </div>
       <div className="mt-5 flex items-baseline gap-2">
-        <span className={`font-display font-black ${accent} text-5xl leading-none`}>€{price}</span>
+        <span className={`font-display font-semibold ${accent} text-5xl leading-none`}>€{price}</span>
         <span className="font-body text-cis-muted text-sm">/ mese</span>
       </div>
       <div className="font-body text-[12px] text-cis-muted mt-1.5">
@@ -1299,7 +1293,7 @@ function PlanCard({
           return (
             <li key={f} className="flex items-start gap-3">
               {isPrefix ? (
-                <span className={`${accent} mt-0.5 flex-shrink-0 font-display font-black text-sm`}>+</span>
+                <span className={`${accent} mt-0.5 flex-shrink-0 font-display font-semibold text-sm`}>+</span>
               ) : (
                 <Check size={15} className={`${accent} mt-1 flex-shrink-0`} strokeWidth={2.4} />
               )}

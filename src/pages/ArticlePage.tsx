@@ -58,18 +58,18 @@ const ArticlePage = () => {
 
       <article className="relative pt-[60px]">
         <div className="max-w-3xl mx-auto px-6 md:px-10 py-20 md:py-28">
-          <a href="/risorse" className="fade-up inline-flex items-center gap-2 font-display font-bold uppercase text-cis-muted hover:text-cis-green text-[11px] transition-colors" style={{ letterSpacing: "0.14em" }}>
+          <a href="/risorse" className="fade-up inline-flex items-center gap-2 font-display font-semibold text-cis-muted hover:text-cis-green text-[11px] transition-colors" style={{ letterSpacing: "0.01em" }}>
             <ArrowLeft size={14} /> Tutte le risorse
           </a>
 
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white mt-7"
+            className="fade-up font-display font-semibold text-cis-white mt-7"
             data-delay="80"
             style={{ fontSize: "clamp(1.8rem, 4.5vw, 3rem)", lineHeight: 1.05, letterSpacing: "-0.01em" }}
           >
             {article.title}
           </h1>
-          <p className="fade-up font-body text-cis-muted mt-4 text-[13px] uppercase" data-delay="140" style={{ letterSpacing: "0.08em" }}>
+          <p className="fade-up font-body text-cis-muted mt-4 text-[13px]" data-delay="140" style={{ letterSpacing: "0.01em" }}>
             {article.readingMinutes} min di lettura · Pubblicato il {new Date(article.publishDate).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}
           </p>
 
@@ -103,7 +103,7 @@ const ArticlePage = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>

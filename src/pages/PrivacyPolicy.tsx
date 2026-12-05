@@ -9,7 +9,7 @@ const Section = ({
 }: { n: string; title: string; children: React.ReactNode }) => (
   <section className="fade-up">
     <h2
-      className="font-display font-bold uppercase text-cis-green text-xl md:text-2xl"
+      className="font-display font-semibold text-cis-green text-xl md:text-2xl"
       style={{ letterSpacing: "0.01em" }}
     >
       {n}. {title}
@@ -21,7 +21,7 @@ const Section = ({
 );
 
 const H3 = ({ children }: { children: React.ReactNode }) => (
-  <h3 className="font-display font-bold uppercase text-cis-white text-[13px] mt-6 mb-1" style={{ letterSpacing: "0.08em" }}>
+  <h3 className="font-display font-semibold text-cis-white text-[13px] mt-6 mb-1" style={{ letterSpacing: "0.01em" }}>
     {children}
   </h3>
 );
@@ -44,13 +44,13 @@ const PrivacyPolicy = () => {
           {/* Header */}
           <div className="fade-up"><span className="tag">Legale</span></div>
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white mt-5"
+            className="fade-up font-display font-semibold text-cis-white mt-5"
             data-delay="80"
             style={{ fontSize: "clamp(2.2rem, 6vw, 3.8rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
           >
             Privacy Policy
           </h1>
-          <p className="fade-up font-body text-cis-muted mt-4 text-[13px] uppercase" data-delay="140" style={{ letterSpacing: "0.1em" }}>
+          <p className="fade-up font-body text-cis-muted mt-4 text-[13px]" data-delay="140" style={{ letterSpacing: "0.01em" }}>
             Ultimo aggiornamento: 15 luglio 2026
           </p>
           <p className="fade-up font-body text-cis-muted mt-6 max-w-2xl text-[1.02rem] leading-relaxed" data-delay="180">

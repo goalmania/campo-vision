@@ -22,7 +22,7 @@ const Resources = () => {
         <div className="max-w-5xl mx-auto px-6 md:px-10 py-24 md:py-28">
           <div className="fade-up"><span className="tag">Risorse</span></div>
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white mt-5"
+            className="fade-up font-display font-semibold text-cis-white mt-5"
             data-delay="80"
             style={{ fontSize: "clamp(2.2rem, 6vw, 4rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
           >
@@ -45,12 +45,12 @@ const Resources = () => {
                 href={`/risorse/${a.slug}`}
                 className="card-cis fade-up p-7 block hover:border-cis-green transition-colors"
               >
-                <div className="font-display font-bold uppercase text-cis-muted text-[11px]" style={{ letterSpacing: "0.14em" }}>
+                <div className="font-display font-semibold text-cis-muted text-[11px]" style={{ letterSpacing: "0.01em" }}>
                   {a.readingMinutes} min di lettura
                 </div>
-                <h2 className="font-display font-bold text-cis-white text-lg mt-3 leading-snug">{a.title}</h2>
+                <h2 className="font-display font-semibold text-cis-white text-lg mt-3 leading-snug">{a.title}</h2>
                 <p className="font-body text-[13.5px] text-cis-muted mt-3 leading-relaxed">{a.description}</p>
-                <div className="mt-5 font-display font-bold uppercase text-cis-green text-[12px] flex items-center gap-2" style={{ letterSpacing: "0.1em" }}>
+                <div className="mt-5 font-display font-semibold text-cis-green text-[12px] flex items-center gap-2" style={{ letterSpacing: "0.01em" }}>
                   Leggi la guida <ArrowRight size={14} />
                 </div>
               </a>
@@ -73,7 +73,7 @@ const Resources = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>

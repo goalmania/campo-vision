@@ -7,7 +7,7 @@ import { scrollToSection } from "@/lib/scrollToSection";
 const links = [
   { label: "Home", id: "home" },
   { label: "ClubIS", id: "clubis" },
-  { label: "Scuole Calcio", id: "scuole-calcio" },
+  { label: "Scuole calcio", id: "scuole-calcio" },
   { label: "DM Scout", id: "dmscout" },
   { label: "Prezzi", id: "prezzi" },
   { label: "Contatti", id: "contatti" },
@@ -75,7 +75,7 @@ export default function Nav() {
             </a>
           ))}
           <a href={hrefFor("contatti")} onClick={handleSectionClick("contatti")} className="btn-primary !py-2.5 !px-4 !text-[12px]">
-            Inizia Gratis <ArrowRight size={14} />
+            Inizia gratis <ArrowRight size={14} />
           </a>
         </div>
 
@@ -104,7 +104,7 @@ export default function Nav() {
               </a>
             ))}
             <a href={hrefFor("contatti")} onClick={handleSectionClick("contatti")} className="btn-primary self-start">
-              Inizia Gratis <ArrowRight size={14} />
+              Inizia gratis <ArrowRight size={14} />
             </a>
           </div>
         </div>

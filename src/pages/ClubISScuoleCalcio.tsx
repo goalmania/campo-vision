@@ -41,14 +41,14 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-24 md:py-32">
           <div className="fade-up flex items-center gap-4 mb-6">
             <img src={logoClubis} alt="ClubIS" style={{ height: 46, width: "auto" }} className="select-none" draggable={false} />
-            <span className="badge-green">ClubIS per Scuole Calcio</span>
+            <span className="badge-green">ClubIS per scuole calcio</span>
           </div>
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white"
+            className="fade-up font-display font-semibold text-cis-white"
             data-delay="80"
             style={{ fontSize: "clamp(2.4rem, 6.5vw, 5.2rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
           >
-            Tu pensi alla crescita dei tuoi ragazzi. A tutto il resto, ci pensa ClubIS.
+            Tu pensi alla crescita dei tuoi ragazzi. A tutto il resto, ci pensa ClubIS
           </h1>
           <p className="fade-up mt-7 font-body text-cis-muted text-[1.1rem] max-w-2xl" data-delay="160">
             Chi gestisce una scuola calcio oggi fa il presidente, il segretario, il contabile e il centralino — tutto
@@ -80,7 +80,7 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-4xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Il problema vero"
-            title={<span>Le serate perse a fare i conti a mano.</span>}
+            title={<span>Le serate perse a fare i conti a mano</span>}
             sub="Excel per le iscrizioni, un gruppo WhatsApp per le comunicazioni, un quaderno per chi ha pagato la retta, rincorse telefoniche a fine mese, ricevute scritte a mano quando arriva marzo e i genitori chiedono i documenti per il 730."
           />
           <p className="fade-up mt-8 font-body text-cis-white/85 text-[1.05rem] leading-relaxed max-w-2xl" data-delay="200">
@@ -96,14 +96,14 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Per chi gestisce"
-            title={<span>Tutto quello che serve a chi guida la scuola calcio.</span>}
+            title={<span>Tutto quello che serve a chi guida la scuola calcio</span>}
             sub="Presidenti e dirigenti, spesso volontari, spesso genitori loro stessi: uno strumento che toglie lavoro invece di aggiungerne."
           />
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {CLUB_FEATURES.map((f, i) => (
               <div key={f.title} className="card-cis fade-up p-6" data-delay={String((i % 3) * 60)}>
                 <f.icon size={22} className="text-cis-green" strokeWidth={1.6} />
-                <div className="font-display font-bold uppercase text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.08em" }}>
+                <div className="font-display font-semibold text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.01em" }}>
                   {f.title}
                 </div>
                 <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">{f.desc}</p>
@@ -126,14 +126,14 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Per le famiglie"
-            title={<span>Un'app che dice esattamente quello che serve a un genitore.</span>}
+            title={<span>Un'app che dice esattamente quello che serve a un genitore</span>}
           />
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {FAMILY_POINTS.map((f, i) => (
               <div key={f.title} className="card-cis fade-up p-6 flex items-start gap-4" data-delay={String((i % 2) * 80)}>
                 <f.icon size={22} className="text-cis-green mt-1 flex-shrink-0" strokeWidth={1.6} />
                 <div>
-                  <div className="font-display font-bold uppercase text-cis-white text-[15px]" style={{ letterSpacing: "0.08em" }}>
+                  <div className="font-display font-semibold text-cis-white text-[15px]" style={{ letterSpacing: "0.01em" }}>
                     {f.title}
                   </div>
                   <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">{f.desc}</p>
@@ -149,7 +149,7 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Schermate reali"
-            title={<span>Stessa piattaforma ClubIS, pensata anche per le scuole calcio.</span>}
+            title={<span>Stessa piattaforma ClubIS, pensata anche per le scuole calcio</span>}
             sub="Ogni schermata è presa dal prodotto in uso, non un mockup."
           />
           <div className="mt-16 fade-up">
@@ -163,7 +163,7 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-4xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Trasparenza sui pagamenti"
-            title={<span>Dove vanno davvero i soldi.</span>}
+            title={<span>Dove vanno davvero i soldi</span>}
             sub="Il punto che rassicura di più."
           />
           <div className="mt-10 card-cis fade-up p-8" data-delay="120">
@@ -201,20 +201,20 @@ const ClubISScuoleCalcio = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Prezzi"
-            title={<span>Un prezzo semplice, una sola cifra.</span>}
+            title={<span>Un prezzo semplice, una sola cifra</span>}
             sub="Nessun costo di attivazione. 7 giorni di prova gratuita, nessuna carta richiesta."
             align="center"
           />
           <div className="mt-14 grid sm:grid-cols-2 gap-5 max-w-3xl mx-auto">
             <div className="card-cis fade-up p-7 md:p-8 rounded-xl">
-              <div className="font-display font-black uppercase text-cis-white text-2xl" style={{ letterSpacing: "0.08em" }}>
+              <div className="font-display font-semibold text-cis-white text-2xl" style={{ letterSpacing: "0.01em" }}>
                 Mensile
               </div>
-              <div className="font-display font-bold uppercase text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.18em" }}>
+              <div className="font-display font-semibold text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.01em" }}>
                 Disattivabile quando vuoi
               </div>
               <div className="mt-5 flex items-baseline gap-2">
-                <span className="font-display font-black text-cis-green text-5xl leading-none">€30</span>
+                <span className="font-display font-semibold text-cis-green text-5xl leading-none">€30</span>
                 <span className="font-body text-cis-muted text-sm">/ mese</span>
               </div>
               <a
@@ -231,19 +231,19 @@ const ClubISScuoleCalcio = () => {
             </div>
             <div className="card-cis fade-up p-7 md:p-8 rounded-xl relative" data-delay="80" style={{ borderColor: "#c8f000" }}>
               <span
-                className="absolute -top-3 left-7 font-display font-black uppercase text-[10px] px-2.5 py-1 rounded"
-                style={{ background: "#c8f000", color: "#0a0a0a", letterSpacing: "0.18em" }}
+                className="absolute -top-3 left-7 font-display font-semibold text-[10px] px-2.5 py-1 rounded"
+                style={{ background: "#c8f000", color: "#0a0a0a", letterSpacing: "0.01em" }}
               >
                 -10%
               </span>
-              <div className="font-display font-black uppercase text-cis-white text-2xl" style={{ letterSpacing: "0.08em" }}>
+              <div className="font-display font-semibold text-cis-white text-2xl" style={{ letterSpacing: "0.01em" }}>
                 Stagionale
               </div>
-              <div className="font-display font-bold uppercase text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.18em" }}>
+              <div className="font-display font-semibold text-cis-muted text-[10px] mt-1.5" style={{ letterSpacing: "0.01em" }}>
                 Agosto → Giugno, 11 mesi
               </div>
               <div className="mt-5 flex items-baseline gap-2">
-                <span className="font-display font-black text-cis-green text-5xl leading-none">€300</span>
+                <span className="font-display font-semibold text-cis-green text-5xl leading-none">€300</span>
                 <span className="font-body text-cis-muted text-sm">/ stagione</span>
               </div>
               <div className="font-body text-[12px] text-cis-muted mt-1.5">
@@ -270,18 +270,14 @@ const ClubISScuoleCalcio = () => {
 
       {/* CTA */}
       <section className="relative py-28 md:py-36 border-b border-cis-line overflow-hidden">
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse 50% 60% at 50% 50%, rgba(200,240,0,0.08), transparent 70%)" }}
-        />
         <div className="relative max-w-3xl mx-auto px-6 md:px-10 text-center">
-          <div className="fade-up"><Tag>Pronti?</Tag></div>
+          <div className="fade-up"><Tag>Prova gratuita</Tag></div>
           <h2
-            className="fade-up font-display font-black text-cis-white uppercase mt-6"
+            className="fade-up font-display font-semibold text-cis-white mt-6"
             data-delay="80"
             style={{ fontSize: "clamp(2.2rem, 6vw, 4rem)", lineHeight: 0.95 }}
           >
-            Basta rincorrere i genitori per la retta.
+            Basta rincorrere i genitori per la retta
           </h2>
           <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-3" data-delay="180">
             <a href={TRIAL_HREF} target="_blank" rel="noopener noreferrer" className="btn-primary">
@@ -304,7 +300,7 @@ const ClubISScuoleCalcio = () => {
             <a href="/"><Logo /></a>
             <div className="flex flex-wrap items-center gap-7">
               <a href="/clubis" className="nav-link">ClubIS</a>
-              <a href="/clubis-scuole-calcio" className="nav-link active">Scuole Calcio</a>
+              <a href="/clubis-scuole-calcio" className="nav-link active">Scuole calcio</a>
               <a href="/dmscout" className="nav-link">DM Scout</a>
               <a href="/risorse" className="nav-link">Risorse</a>
               <a href="/#prezzi" className="nav-link">Prezzi</a>
@@ -313,7 +309,7 @@ const ClubISScuoleCalcio = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>

@@ -27,7 +27,7 @@ function DialogHeaderText() {
     <div className="mb-1">
       <span className="badge-green">Richiedi una demo</span>
       <DialogTitle
-        className="font-display font-black uppercase text-cis-white mt-3"
+        className="font-display font-semibold text-cis-white mt-3"
         style={{ fontSize: "1.6rem", lineHeight: 1 }}
       >
         Parliamo della tua società.

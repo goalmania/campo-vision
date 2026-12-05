@@ -45,11 +45,11 @@ const DmScout = () => {
             <span className="badge-gold">Per agenzie & scout</span>
           </div>
           <h1
-            className="fade-up font-display font-black uppercase text-cis-white"
+            className="fade-up font-display font-semibold text-cis-white"
             data-delay="80"
             style={{ fontSize: "clamp(2.4rem, 6.5vw, 5.2rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
           >
-            Lo scouting moderno, con l'AI.
+            Database, report e confronti per chi fa scouting
           </h1>
           <p className="fade-up mt-7 font-body text-cis-muted text-[1.1rem] max-w-2xl" data-delay="160">
             DM Scout è la piattaforma di scouting calcistico professionale con intelligenza artificiale per scout,
@@ -78,14 +78,14 @@ const DmScout = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Cosa puoi fare"
-            title={<span>Ogni funzione, per il flusso reale dello scout.</span>}
+            title={<span>Ogni funzione, per il flusso reale dello scout</span>}
             sub="Niente rumore, solo decisioni: dal report al verdetto in pochi click."
           />
           <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {DM_FEATURES.map((f, i) => (
               <div key={f.title} className="card-cis gold fade-up p-6" data-delay={String((i % 3) * 60)}>
                 <f.icon size={22} className="text-cis-gold" strokeWidth={1.6} />
-                <div className="font-display font-bold uppercase text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.08em" }}>
+                <div className="font-display font-semibold text-cis-white text-[15px] mt-4" style={{ letterSpacing: "0.01em" }}>
                   {f.title}
                 </div>
                 <p className="font-body text-[13.5px] text-cis-muted mt-2 leading-relaxed">{f.desc}</p>
@@ -108,7 +108,7 @@ const DmScout = () => {
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <SectionTitle
             tag="Schermate reali"
-            title={<span>Com'è fatto DM Scout.</span>}
+            title={<span>Com'è fatto DM Scout</span>}
           />
           <div className="mt-14 fade-up">
             <ScreenshotGallery shots={DMSHOTS} accent="gold" />
@@ -118,18 +118,14 @@ const DmScout = () => {
 
       {/* CTA */}
       <section className="relative py-28 md:py-36 border-b border-cis-line overflow-hidden">
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse 50% 60% at 50% 50%, rgba(255,179,0,0.08), transparent 70%)" }}
-        />
         <div className="relative max-w-3xl mx-auto px-6 md:px-10 text-center">
-          <div className="fade-up"><Tag>Pronti?</Tag></div>
+          <div className="fade-up"><Tag>Prova gratuita</Tag></div>
           <h2
-            className="fade-up font-display font-black text-cis-white uppercase mt-6"
+            className="fade-up font-display font-semibold text-cis-white mt-6"
             data-delay="80"
             style={{ fontSize: "clamp(2.2rem, 6vw, 4rem)", lineHeight: 0.95 }}
           >
-            Digitalizza il tuo scouting oggi.
+            Provalo sui tuoi giocatori per 7 giorni
           </h2>
           <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-3" data-delay="180">
             <a href="https://dmscout.it" target="_blank" rel="noopener noreferrer" className="btn-gold">
@@ -147,7 +143,7 @@ const DmScout = () => {
             <a href="/"><Logo /></a>
             <div className="flex flex-wrap items-center gap-7">
               <a href="/clubis" className="nav-link">ClubIS</a>
-              <a href="/clubis-scuole-calcio" className="nav-link">Scuole Calcio</a>
+              <a href="/clubis-scuole-calcio" className="nav-link">Scuole calcio</a>
               <a href="/dmscout" className="nav-link active">DM Scout</a>
               <a href="/risorse" className="nav-link">Risorse</a>
               <a href="/#prezzi" className="nav-link">Prezzi</a>
@@ -156,7 +152,7 @@ const DmScout = () => {
           </div>
           <div className="my-9 h-px bg-cis-line" />
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-bold text-[11px] uppercase" style={{ letterSpacing: "0.16em" }}>
+            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
               <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
               <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
               <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>
