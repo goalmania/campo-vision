@@ -1,28 +1,41 @@
+import { ArrowRight } from "lucide-react";
 import { useFadeUp } from "@/hooks/useFadeUp";
 import { useDocumentMeta } from "@/hooks/useDocumentMeta";
 import { useJsonLd } from "@/hooks/useJsonLd";
 import Nav from "@/components/Nav";
-import Logo from "@/components/Logo";
-import logoClubis from "@/assets/logo-clubis.webp";
 import DemoRequestDialog from "@/components/DemoRequestDialog";
 import ExitIntentPopup from "@/components/ExitIntentPopup";
-import { ArrowRight, Check } from "lucide-react";
 import {
-  Tag, SectionTitle, ROLES, CLUBSHOTS, RoleCard, ScreenshotGallery,
-} from "./Index";
+  PitchPage, ProductHero, Heading, Halfway, StartingEleven, Gallery, Steps, Faq, Kickoff, SiteFooter, Board, Ticks, TRIAL_CLUB,
+} from "@/components/pitch/Pitch";
+import { ROLES, CLUBSHOTS } from "@/data/site";
+import { WEEK, START_STEPS, FAQS } from "./Index";
+import logoClubis from "@/assets/logo-clubis.webp";
+import clubDisponibilita from "@/assets/clubis-disponibilita.webp";
 
-const TITLE = "ClubIS — Funzionalità, Dashboard e Prezzi | DM Football Services";
+const TITLE = "ClubIS — Gestionale per società di calcio: funzioni, ruoli e prezzi | DM Football Services";
 const DESCRIPTION =
-  "Scopri come funziona ClubIS: 11 dashboard per ruolo, analisi automatica Comunicati Ufficiali FIGC/LND, distinte gara, rimborsi SEPA e Financial Fair Play in tempo reale. Un unico piano da €50/mese, tutto sbloccato, 7 giorni di prova gratuita.";
+  "ClubIS è il gestionale per società di calcio dilettantistiche: 11 dashboard per ruolo, analisi dei comunicati FIGC/LND, certificati con avvisi, distinte, quote e rimborsi SEPA. €50 al mese, 7 giorni di prova gratuita.";
 const CANONICAL = "https://dmfootballservices.it/clubis";
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
-const HIGHLIGHTS = [
-  "11 dashboard role-based, una per ogni ruolo del club",
-  "Analisi automatica Comunicati Ufficiali FIGC/LND in 60 secondi",
-  "Distinte gara con controllo squalifiche automatico",
-  "Rimborsi SEPA in batch: file XML pronto per la banca",
-  "Financial Fair Play in tempo reale",
-  "Settore giovanile multi-squadra nella stessa piattaforma",
+const PLANS = [
+  {
+    name: "ClubIS", tag: "Per una società", price: "€50", href: "https://clubis.it/registrati?piano=starter",
+    items: [
+      "Tutte le funzioni sbloccate, nessun limite artificiale", "Gestione rosa e tesseramenti", "Certificati medici con avvisi automatici",
+      "Quote iscrizione e piani rateali", "Calendario e distinte gara", "Prima nota e rendiconto", "11 dashboard per ruolo",
+      "Settore giovanile multi-squadra", "Analisi automatica C.U. FIGC/LND", "Rimborsi SEPA batch", "Registro IVA sincronizzato", "Supporto email 24h",
+    ],
+  },
+  {
+    name: "Multi-club", tag: "Per chi gestisce più società", price: "€100", href: "https://clubis.it/registrati?piano=pro",
+    items: ["Tutto ClubIS", "Più società nello stesso account", "Passaggio rapido tra i club", "Supporto prioritario"],
+  },
+  {
+    name: "5+ club", tag: "Oltre 5 società", price: "€179", href: "https://clubis.it/registrati?piano=elite",
+    items: ["Tutto Multi-club", "Utenti illimitati", "Onboarding dedicato in 2 sessioni", "Supporto prioritario in 4 ore su WhatsApp", "Report mensile esecutivo automatico", "Accesso anticipato alle nuove funzioni"],
+  },
 ];
 
 const ClubIS = () => {
@@ -38,132 +51,68 @@ const ClubIS = () => {
   });
 
   return (
-    <div id="top" className="relative">
+    <PitchPage>
       <Nav />
       <ExitIntentPopup source="exit-intent-clubis" />
 
-      {/* HEADER */}
-      <section className="relative pt-[60px] border-b border-cis-line" style={{ background: "#0c0c0c" }}>
-        <div className="max-w-7xl mx-auto px-6 md:px-10 py-24 md:py-32">
-          <div className="fade-up flex items-center gap-4 mb-6">
-            <img src={logoClubis} alt="ClubIS" style={{ height: 46, width: "auto" }} className="select-none" draggable={false} />
-            <span className="badge-green">Per società strutturate</span>
-          </div>
-          <h1
-            className="fade-up font-display font-semibold text-cis-white"
-            data-delay="80"
-            style={{ fontSize: "clamp(2.4rem, 6.5vw, 5.2rem)", lineHeight: 0.95, letterSpacing: "-0.01em" }}
-          >
-            Tutte le funzionalità di ClubIS, dashboard per dashboard
-          </h1>
-          <p className="fade-up mt-7 font-body text-cis-muted text-[1.1rem] max-w-2xl" data-delay="160">
-            ClubIS sostituisce fogli Excel, chat WhatsApp e PDF sparsi con un'unica piattaforma condivisa tra
-            presidenza, segreteria, area tecnica, mercato, staff medico e famiglie. Costruito nativamente per il
-            calcio italiano di Eccellenza, Promozione e Serie D, con automazione diretta dei processi FIGC e LND.
-          </p>
-          <ul className="fade-up mt-8 grid sm:grid-cols-2 gap-x-8 gap-y-2.5 max-w-2xl" data-delay="220">
-            {HIGHLIGHTS.map((h) => (
-              <li key={h} className="flex items-start gap-2.5">
-                <Check size={14} className="text-cis-green mt-1 flex-shrink-0" strokeWidth={2.4} />
-                <span className="font-body text-[13.5px] text-cis-white/85 leading-snug">{h}</span>
-              </li>
-            ))}
-          </ul>
-          <div className="fade-up mt-10 flex flex-wrap gap-3" data-delay="280">
-            <a href="https://clubis.it/registrati?piano=pro" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Prova ClubIS — 7 giorni gratis <ArrowRight size={15} />
-            </a>
-            <DemoRequestDialog source="header-clubis">
-              <button type="button" className="btn-outline">Richiedi una demo</button>
-            </DemoRequestDialog>
-            <a href="/#prezzi" className="nav-link">Vedi i piani e i prezzi →</a>
-          </div>
-        </div>
+      <ProductHero
+        logo={logoClubis} logoAlt="ClubIS"
+        title={<>Tutta la società<span className="block text-cis-green mt-2">in un posto solo</span></>}
+        sub="ClubIS sostituisce fogli Excel, gruppi WhatsApp e PDF sparsi con una piattaforma condivisa tra presidenza, segreteria, area tecnica, staff medico e famiglie. È fatto per Eccellenza, Promozione, Serie D e i settori giovanili con più squadre."
+        shot={clubDisponibilita} shotAlt="La pagina Disponibilità di ClubIS: squalificati, diffidati, infortunati e certificati scaduti"
+      >
+        <a href={TRIAL_CLUB} {...ext} className="btn-primary">Prova ClubIS gratis per 7 giorni <ArrowRight size={16} /></a>
+        <DemoRequestDialog source="header-clubis">
+          <button type="button" className="btn-outline">Richiedi una demo</button>
+        </DemoRequestDialog>
+      </ProductHero>
+
+      <section id="problemi" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title="Cosa cambia nella settimana del club" sub="Gli stessi cinque momenti che oggi costano punti, multe e serate." />
+        <Halfway rows={WEEK} />
       </section>
 
-      {/* SCREENSHOTS */}
-      <section className="relative py-24 md:py-32 border-b border-cis-line">
-        <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <SectionTitle
-            tag="Schermate reali"
-            title={<span>Com'è fatto ClubIS</span>}
-            sub="Ogni schermata è presa dal prodotto in uso, non un mockup."
-          />
-          <div className="mt-16 fade-up">
-            <ScreenshotGallery shots={CLUBSHOTS} accent="green" />
-          </div>
-        </div>
+      <section id="ruoli" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+        <Heading title="Undici ruoli, una dashboard ciascuno" sub="Ogni ruolo vede solo le funzioni che gli servono. Scegli un ruolo per l'elenco completo e il video della sua dashboard." />
+        <StartingEleven roles={ROLES} />
       </section>
 
-      {/* ROLES */}
-      <section className="relative py-24 md:py-32 border-b border-cis-line" style={{ background: "#0c0c0c" }}>
-        <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <SectionTitle
-            tag="Dashboard per ruolo"
-            title={<span>11 ruoli. Una dashboard ciascuno</span>}
-            sub="Ogni ruolo vede solo le funzioni che gli servono. Apri ogni card per i dettagli."
-          />
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 items-start">
-            {ROLES.map((r, i) => (
-              <RoleCard role={r} key={r.name} delay={(i % 3) * 60} />
-            ))}
-          </div>
-        </div>
+      <section id="schermate" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title="Com'è fatto ClubIS" sub="Ogni schermata è presa dal prodotto in uso, con i dati del club demo." />
+        <Gallery shots={CLUBSHOTS} />
       </section>
 
-      {/* CTA */}
-      <section className="relative py-28 md:py-36 border-b border-cis-line overflow-hidden">
-        <div className="relative max-w-3xl mx-auto px-6 md:px-10 text-center">
-          <div className="fade-up"><Tag>Prova gratuita</Tag></div>
-          <h2
-            className="fade-up font-display font-semibold text-cis-white mt-6"
-            data-delay="80"
-            style={{ fontSize: "clamp(2.2rem, 6vw, 4rem)", lineHeight: 0.95 }}
-          >
-            Provalo sulla tua società per 7 giorni
-          </h2>
-          <div className="fade-up mt-10 flex flex-wrap items-center justify-center gap-3" data-delay="180">
-            <a href="https://clubis.it/registrati?piano=pro" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Prova ClubIS gratis <ArrowRight size={15} />
-            </a>
-            <DemoRequestDialog source="footer-clubis">
-              <button type="button" className="btn-outline">Richiedi una demo</button>
-            </DemoRequestDialog>
-          </div>
-          <div className="fade-up mt-6" data-delay="220">
-            <a href="/" className="nav-link">← Torna alla home</a>
-          </div>
-        </div>
-      </section>
-
-      {/* FOOTER */}
-      <footer className="relative pt-14 pb-10" style={{ background: "#111111" }}>
-        <div className="max-w-7xl mx-auto px-6 md:px-10">
-          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <a href="/"><Logo /></a>
-            <div className="flex flex-wrap items-center gap-7">
-              <a href="/clubis" className="nav-link active">ClubIS</a>
-              <a href="/clubis-scuole-calcio" className="nav-link">Scuole calcio</a>
-              <a href="/dmscout" className="nav-link">DM Scout</a>
-              <a href="/risorse" className="nav-link">Risorse</a>
-              <a href="/#prezzi" className="nav-link">Prezzi</a>
-              <a href="/#contatti" className="nav-link">Contatti</a>
+      <section id="prezzi" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+        <Heading title="Un piano, tutto sbloccato" sub="Cambia solo il numero di società che gestisci nello stesso account. IVA esclusa, 15% in meno pagando l'anno, nessun costo di attivazione." />
+        <div className="mt-16 grid lg:grid-cols-3 border-t-2" style={{ borderColor: "var(--c-chalk)" }}>
+          {PLANS.map((p, i) => (
+            <div key={p.name} className={`fade-up py-10 lg:py-12 flex flex-col ${i > 0 ? "border-t lg:border-t-0 lg:border-l-2 border-cis-line lg:pl-10" : ""} ${i < 2 ? "lg:pr-10" : ""}`} style={i > 0 ? { borderLeftColor: "var(--c-chalk)" } : undefined}>
+              <h3 className="font-display font-bold text-[26px] text-cis-white">{p.name}</h3>
+              <p className="text-[14px] text-cis-muted mt-1">{p.tag}</p>
+              <div className="mt-6 flex items-end gap-3">
+                <Board text={p.price} size="46px" label={`${p.price} al mese`} />
+                <span className="text-[14px] text-cis-muted pb-1">al mese</span>
+              </div>
+              <div className="mt-8 flex-1"><Ticks items={p.items} /></div>
+              <a href={p.href} {...ext} className={`${i === 0 ? "btn-primary" : "btn-outline"} mt-10 self-start`}>Inizia la prova gratuita <ArrowRight size={16} /></a>
             </div>
-          </div>
-          <div className="my-9 h-px bg-cis-line" />
-          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-cis-muted">
-            <div className="flex flex-wrap gap-5 font-display font-semibold text-[11px]" style={{ letterSpacing: "0.01em" }}>
-              <a href="/privacy" className="hover:text-cis-white">Privacy Policy</a>
-              <a href="/termini" className="hover:text-cis-white">Termini di Servizio</a>
-              <a href="/cookie" className="hover:text-cis-white">Cookie Policy</a>
-            </div>
-            <div className="font-body text-xs">
-              © 2026 DM Football Services — Tutti i diritti riservati.
-            </div>
-          </div>
+          ))}
         </div>
-      </footer>
-    </div>
+      </section>
+
+      <section id="come-si-parte" className="field py-28 md:py-36 border-t border-cis-line">
+        <Heading title="Operativi in un pomeriggio" />
+        <Steps steps={START_STEPS} />
+      </section>
+
+      <section id="faq" className="field py-28 md:py-36 border-t border-cis-line bg-cis-dark">
+        <Heading title="Prima di provarlo" />
+        <Faq items={FAQS} />
+      </section>
+
+      <Kickoff source="footer-clubis" title={<>Provalo sulla tua società<span className="block text-cis-green">per 7 giorni</span></>} />
+      <SiteFooter />
+    </PitchPage>
   );
 };
 
