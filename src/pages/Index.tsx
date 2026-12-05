@@ -36,6 +36,8 @@ import {
   Volume2, MessageCircle, Euro, CalendarDays, Smartphone, HeartHandshake, Wallet,
 } from "lucide-react";
 
+const TRIAL_HREF = "https://clubis.it/registrati?piano=starter";
+
 const WHATSAPP_HREF =
   "https://wa.me/393510800258?text=" +
   encodeURIComponent("Ciao, ho visto ClubIS sul sito e vorrei parlare con voi per la mia società.");
@@ -441,38 +443,42 @@ const Index = () => {
 
         <div className="relative max-w-7xl mx-auto px-6 md:px-10 py-24 w-full grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-12 lg:gap-16 items-center">
           <div>
-          <div className="fade-up"><Tag>ClubIS e DM Scout, di DM Football Services</Tag></div>
+          <div className="fade-up"><Tag>Gestionale per società di calcio e scuole calcio</Tag></div>
           <h1
             className="font-display font-semibold mt-7 fade-up"
             data-delay="80"
-            aria-label="Il gestionale per società di calcio strutturate"
+            aria-label="Meno serate in segreteria, nessuna sorpresa la domenica"
             style={{
               fontSize: "clamp(2.6rem, 5.6vw, 5.2rem)",
               lineHeight: 0.92,
               letterSpacing: "-0.015em",
             }}
           >
-            <span className="block text-cis-white" aria-hidden="true">Il gestionale per</span>
-            <span className="block text-cis-white" aria-hidden="true">società di calcio</span>
-            <span className="block text-cis-green" aria-hidden="true">strutturate</span>
+            <span className="block text-cis-white" aria-hidden="true">Meno serate in segreteria</span>
+            <span className="block text-cis-green" aria-hidden="true">Nessuna sorpresa la domenica</span>
           </h1>
           <p className="fade-up mt-8 font-body text-cis-muted text-[1.1rem] max-w-[600px]" data-delay="160">
-            <span className="text-cis-white">ClubIS</span> è il gestionale completo per club con più ruoli e reparti da coordinare: presidenza, segreteria, area tecnica, mercato, medico, famiglie. Con <span className="text-cis-white">DM Scout</span> integrato per lo scouting professionale.
+            <span className="text-cis-white">ClubIS</span> mette in un posto solo tesseramenti, certificati medici, distinte, quote e comunicati FIGC. Ti avvisa prima che qualcosa scada e dà a ogni ruolo del club la sua dashboard, famiglie comprese.
           </p>
           <div className="fade-up mt-10 flex flex-wrap gap-3" data-delay="240">
-            <a href="#clubis" className="btn-primary">Scopri ClubIS <ArrowRight size={15} /></a>
-            <a href="#dmscout" className="btn-outline">Scopri DM Scout <ArrowRight size={15} /></a>
+            <a href={TRIAL_HREF} target="_blank" rel="noopener noreferrer" className="btn-primary">Prova ClubIS gratis per 7 giorni <ArrowRight size={15} /></a>
+            <DemoRequestDialog source="hero">
+              <button type="button" className="btn-outline">Richiedi una demo</button>
+            </DemoRequestDialog>
           </div>
+          <p className="fade-up mt-4 font-body text-[13px] text-cis-muted" data-delay="280">
+            Nessuna carta di credito · da €30 al mese · ti rispondiamo di persona su WhatsApp
+          </p>
 
-          {/* Stats */}
+          {/* Cosa fa, in numeri verificabili */}
           <div className="mt-12 fade-up grid grid-cols-3 gap-6 border-t border-cis-line pt-8" data-delay="320">
             {[
+              { v: "30 · 7 · 0", l: "Giorni prima della scadenza di un certificato in cui arriva l'avviso" },
+              { v: "C.U.", l: "Incolli il comunicato FIGC, squalifiche e diffide vanno sulla rosa" },
               { v: "11", l: "Ruoli, ognuno con la sua dashboard" },
-              { v: "100+", l: "Funzioni" },
-              { v: "2", l: "Prodotti collegati" },
             ].map((s) => (
               <div key={s.l}>
-                <div className="font-display font-semibold text-cis-white text-[2.4rem] leading-none tabular-nums">{s.v}</div>
+                <div className="font-display font-semibold text-cis-white text-[1.6rem] sm:text-[2.4rem] leading-none tabular-nums whitespace-nowrap">{s.v}</div>
                 <div className="font-body text-cis-muted text-[13px] mt-2">
                   {s.l}
                 </div>
@@ -497,6 +503,9 @@ const Index = () => {
           </figure>
         </div>
       </section>
+
+      <PainSection />
+      <StartSteps />
 
       {/* ═══════════════ CLUBIS ═══════════════ */}
       <section id="clubis" className="relative py-28 md:py-36 border-t border-cis-line" style={{ background: "#0c0c0c" }}>
@@ -676,6 +685,8 @@ const Index = () => {
 
       {/* ═══════════════ PREZZI ═══════════════ */}
       <Pricing />
+
+      <Faq />
 
       {/* ═══════════════ CTA FINALE ═══════════════ */}
       <section id="contatti" className="relative py-32 md:py-40 border-t border-cis-line overflow-hidden">
@@ -1316,6 +1327,132 @@ function PlanCard({
         7 giorni gratis · nessuna carta richiesta
       </div>
     </div>
+  );
+}
+
+/* ───────────── Problemi che ClubIS risolve ───────────── */
+const PAINS = [
+  {
+    t: "Lo squalificato finito in distinta",
+    p: "Il comunicato esce il giovedì, nessuno lo legge fino in fondo e la domenica in distinta c'è un giocatore che doveva stare fuori. Basta che entri per un minuto e la gara si perde 0-3 a tavolino.",
+    fix: "Incolli il C.U. e squalifiche e diffide finiscono sulla rosa. La pagina Disponibilità ti dice chi può giocare.",
+  },
+  {
+    t: "Il certificato scaduto da due settimane",
+    p: "Nessuno se n'è accorto e il ragazzo ha giocato. Se succede qualcosa risponde la società, e il presidente rischia l'inibizione.",
+    fix: "Avvisi a 30, 7 e 0 giorni dalla scadenza. Chi ha il certificato scaduto compare tra gli indisponibili.",
+  },
+  {
+    t: "Le quote in contanti e il quaderno",
+    p: "Chi ha pagato? Chi deve ancora? Il segretario rincorre i genitori su WhatsApp e a fine stagione i conti non tornano.",
+    fix: "Lo stato di ogni quota è sempre visibile, con rate, solleciti dall'app e pagamento dal telefono.",
+  },
+  {
+    t: "Le ricevute per il 730 scritte a mano",
+    p: "A marzo i genitori chiedono la ricevuta per la detrazione, tutti insieme. Qualcuno passa le serate a compilarle una per una.",
+    fix: "Ogni pagamento genera la sua quietanza, già pronta da scaricare.",
+  },
+  {
+    t: "Tutto sparso tra gruppi e fogli Excel",
+    p: "Convocazioni su un gruppo, calendario su un altro, la rosa in un file che ha solo il direttore. Quando lui non risponde, si ferma tutto.",
+    fix: "Ognuno entra con il suo ruolo e vede la sua dashboard. Le famiglie hanno la loro app.",
+  },
+];
+
+function PainSection() {
+  return (
+    <section id="problemi" className="relative py-28 md:py-36 border-t border-cis-line">
+      <div className="max-w-7xl mx-auto px-6 md:px-10">
+        <SectionTitle
+          tag="Il problema"
+          title="Quello che oggi costa punti, multe e serate"
+          sub="Nelle società dilettantistiche i guai arrivano quasi sempre dalla carta: un comunicato non letto, una scadenza dimenticata, un pagamento segnato a matita."
+        />
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {PAINS.map((x, i) => (
+            <div key={x.t} className="card-cis fade-up p-6 flex flex-col" data-delay={String((i % 3) * 60)}>
+              <div className="font-display font-semibold text-cis-white text-[19px] leading-tight">{x.t}</div>
+              <p className="font-body text-[14px] text-cis-muted mt-3 leading-relaxed flex-1">{x.p}</p>
+              <div className="mt-5 pt-4 border-t border-cis-line">
+                <div className="font-body font-medium text-[12px] text-cis-green">Con ClubIS</div>
+                <p className="font-body text-[14px] text-cis-white/85 mt-1.5 leading-snug">{x.fix}</p>
+              </div>
+            </div>
+          ))}
+          <div className="fade-up p-6 flex flex-col justify-center rounded-xl border border-cis-green/40" data-delay="120">
+            <div className="font-display font-semibold text-cis-white text-[19px] leading-tight">Ti sei riconosciuto in almeno una?</div>
+            <p className="font-body text-[14px] text-cis-muted mt-3 leading-relaxed">
+              Provalo sulla tua società per 7 giorni, senza carta di credito.
+            </p>
+            <a href={TRIAL_HREF} target="_blank" rel="noopener noreferrer" className="btn-primary mt-6 self-start">
+              Prova ClubIS gratis <ArrowRight size={15} />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ───────────── Come si parte ───────────── */
+const STEPS = [
+  { t: "Ti registri su clubis.it", p: "Sette giorni di prova, nessuna carta. Una checklist ti guida nella configurazione della società." },
+  { t: "Importi la rosa", p: "Carichi i giocatori da un file CSV, anche esportato dal foglio Excel che usi oggi." },
+  { t: "Inviti staff e famiglie", p: "Mandi un link a ciascuno: entra con il suo ruolo e vede solo quello che gli serve." },
+];
+
+function StartSteps() {
+  return (
+    <section id="come-si-parte" className="relative py-24 md:py-28 border-t border-cis-line" style={{ background: "#0c0c0c" }}>
+      <div className="max-w-7xl mx-auto px-6 md:px-10">
+        <SectionTitle tag="Come si parte" title="Operativi in un pomeriggio" />
+        <ol className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-4">
+          {STEPS.map((x, i) => (
+            <li key={x.t} className="card-cis fade-up p-6" data-delay={String(i * 60)}>
+              <div className="font-display font-semibold text-cis-green text-[2.4rem] leading-none tabular-nums">{i + 1}</div>
+              <div className="font-display font-semibold text-cis-white text-[19px] mt-4">{x.t}</div>
+              <p className="font-body text-[14px] text-cis-muted mt-2 leading-relaxed">{x.p}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="fade-up font-body text-[14px] text-cis-muted mt-8">
+          Se ti blocchi,{" "}
+          <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer" className="text-cis-white underline underline-offset-4 hover:text-cis-green">scrivici su WhatsApp</a>{" "}
+          e ti aiutiamo noi.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ───────────── Domande frequenti ───────────── */
+const FAQS = [
+  { q: "I miei dirigenti non sono pratici di computer", a: "Ognuno vede solo la sua dashboard, con le funzioni del suo ruolo, e la usa anche dal telefono. L'allenatore segna le presenze, il custode apre un ticket: niente di più." },
+  { q: "Abbiamo già tutto su Excel", a: "Non riparti da zero: la rosa si importa da CSV, che qualsiasi foglio Excel sa esportare." },
+  { q: "Quanto costa?", a: "ClubIS costa €50 al mese per una società, IVA esclusa, con il 15% di sconto pagando l'anno. Per le scuole calcio €30 al mese o €300 a stagione. Non ci sono costi di attivazione." },
+  { q: "Cosa succede finiti i 7 giorni di prova?", a: "Non ti abbiamo chiesto la carta, quindi non parte nessun addebito. Se vuoi continuare scegli un piano, altrimenti non devi fare nulla." },
+  { q: "Chi vede i dati dei ragazzi?", a: "Ogni ruolo vede solo la sua parte. Un genitore vede il profilo del proprio figlio e le comunicazioni della sua categoria." },
+  { q: "È collegato al portale FIGC?", a: "No, non è un'integrazione ufficiale. ClubIS legge il PDF del calendario e il testo dei comunicati che la società scarica già, e ne ricava partite, squalifiche e diffide." },
+];
+
+function Faq() {
+  return (
+    <section id="faq" className="relative py-28 md:py-36 border-t border-cis-line">
+      <div className="max-w-3xl mx-auto px-6 md:px-10">
+        <SectionTitle tag="Domande frequenti" title="Prima di provarlo" />
+        <div className="mt-12 border-t border-cis-line">
+          {FAQS.map((f) => (
+            <details key={f.q} className="group border-b border-cis-line py-5">
+              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-cis-white text-[18px]">
+                {f.q}
+                <ChevronDown size={18} className="text-cis-muted flex-shrink-0 transition-transform group-open:rotate-180" />
+              </summary>
+              <p className="font-body text-[15px] text-cis-muted mt-3 leading-relaxed">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
