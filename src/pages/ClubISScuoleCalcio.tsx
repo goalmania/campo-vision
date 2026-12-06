@@ -6,8 +6,7 @@ import Nav from "@/components/Nav";
 import DemoRequestDialog from "@/components/DemoRequestDialog";
 import ExitIntentPopup from "@/components/ExitIntentPopup";
 import {
-  PitchPage, ProductHero, Heading, Halfway, FeatureGrid, Gallery, Steps, Kickoff, SiteFooter, Board, Ticks, TRIAL_SCUOLA, type HalfRow,
-} from "@/components/pitch/Pitch";
+  PitchPage, ProductHero, Heading, Halfway, FeatureGrid, Gallery, Steps, Kickoff, SiteFooter, Board, Ticks, TRIAL_SCUOLA, type HalfRow, Guides } from "@/components/pitch/Pitch";
 import { CLUBSHOTS, SCUOLA_CALCIO_FEATURES, SCUOLA_CALCIO_FAMILY_POINTS, SCUOLA_CALCIO_HIGHLIGHTS } from "@/data/site";
 import { START_STEPS } from "./Index";
 import logoClubis from "@/assets/logo-clubis.webp";
@@ -146,6 +145,8 @@ const ClubISScuoleCalcio = () => {
         <Heading title={<>Operativi <span className="text-cis-green">in un pomeriggio</span></>} />
         <Steps steps={START_STEPS} />
       </section>
+
+      <Guides slugs={["gestionale-scuola-calcio-cosa-deve-fare", "quote-rette-scuola-calcio-quietanze-730", "certificati-medici-scadenza-societa-calcio", "golee-prezzi-alternativa-calcio"]} />
 
       <Kickoff source="footer-clubis-scuole-calcio" trialHref={TRIAL_SCUOLA} cta="Prova gratis per 7 giorni" title={<>Prova ClubIS sulla tua scuola calcio<span className="block text-cis-green">per 7 giorni</span></>} />
       <SiteFooter />

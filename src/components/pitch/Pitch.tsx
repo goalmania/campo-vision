@@ -4,6 +4,7 @@ import Logo from "@/components/Logo";
 import DemoRequestForm from "@/components/DemoRequestForm";
 import { SmartVideo } from "./Video";
 import type { Role } from "@/data/site";
+import { ARTICLES } from "@/data/articles";
 
 export const WHATSAPP_HREF =
   "https://wa.me/393510800258?text=" +
@@ -351,3 +352,21 @@ export function FeatureGrid({
     </ul>
   );
 }
+
+/* Guide correlate: link interni dalle pagine prodotto alle guide di /risorse */
+export const Guides = ({ slugs }: { slugs: string[] }) => (
+  <section className="field py-20 md:py-28 border-t border-cis-line">
+    <h2 className="display-m text-cis-white">Guide <span className="text-cis-green">per chi gestisce</span></h2>
+    <ul className="mt-8 grid md:grid-cols-2 gap-x-10 border-t border-cis-line max-w-5xl">
+      {slugs.map((s) => ARTICLES.find((a) => a.slug === s)).filter(Boolean).map((a) => (
+        <li key={a!.slug} className="border-b border-cis-line">
+          <a href={`/risorse/${a!.slug}`} className="flex items-start justify-between gap-4 py-5 text-cis-white hover:text-cis-green transition-colors">
+            <span className="text-[15px] leading-snug">{a!.title}</span>
+            <ArrowRight size={16} className="mt-1 shrink-0" />
+          </a>
+        </li>
+      ))}
+    </ul>
+    <a href="/risorse" className="text-link inline-block mt-6 text-sm">Tutte le guide</a>
+  </section>
+);

@@ -6,8 +6,7 @@ import Nav from "@/components/Nav";
 import DemoRequestDialog from "@/components/DemoRequestDialog";
 import ExitIntentPopup from "@/components/ExitIntentPopup";
 import {
-  PitchPage, ProductHero, Heading, Halfway, StartingEleven, Gallery, Steps, Faq, Kickoff, SiteFooter, Board, Ticks, TRIAL_CLUB,
-} from "@/components/pitch/Pitch";
+  PitchPage, ProductHero, Heading, Halfway, StartingEleven, Gallery, Steps, Faq, Kickoff, SiteFooter, Board, Ticks, TRIAL_CLUB, Guides } from "@/components/pitch/Pitch";
 import { ROLES, CLUBSHOTS } from "@/data/site";
 import { WEEK, START_STEPS, FAQS } from "./Index";
 import logoClubis from "@/assets/logo-clubis.webp";
@@ -116,6 +115,8 @@ const ClubIS = () => {
         <Heading title={<>Prima di <span className="text-cis-green">provarlo</span></>} />
         <Faq items={FAQS} />
       </section>
+
+      <Guides slugs={["gestionale-asd-calcio", "squalificati-distinta-gara-calcio-dilettanti", "certificati-medici-scadenza-societa-calcio", "app-per-allenatori-calcio", "golee-prezzi-alternativa-calcio", "come-scegliere-gestionale-societa-calcio"]} />
 
       <Kickoff source="footer-clubis" title={<>Provalo sulla tua società<span className="block text-cis-green">per 7 giorni</span></>} />
       <SiteFooter />

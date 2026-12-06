@@ -342,4 +342,88 @@ export const ARTICLES: Article[] = [
       </>
     ),
   },
+  {
+    slug: "golee-prezzi-alternativa-calcio",
+    title: "Golee: prezzi, piani e quando conviene un gestionale solo per il calcio",
+    description: "I piani di Golee (Free, Plus, Premium) letti dalla pagina prezzi ufficiale, e le differenze con ClubIS per chi gestisce una società di calcio o una scuola calcio.",
+    publishDate: "2026-12-06",
+    readingMinutes: 5,
+    body: (
+      <>
+        <P>Golee è un gestionale per associazioni sportive di ogni disciplina. ClubIS lo facciamo noi ed è pensato solo per il calcio. Questa pagina mette in fila i dati pubblici di Golee e quelli di ClubIS, così chi gestisce una società di calcio può decidere da solo. I prezzi di Golee li abbiamo letti il 6 dicembre 2026 sulla loro <a href="https://golee.it/prezzi" rel="nofollow noopener" target="_blank" style={{ color: "var(--c-green)" }}>pagina prezzi</a>: prima di scegliere ricontrollali lì, perché possono cambiare.</P>
+
+        <H2>I piani di Golee</H2>
+        <UL>
+          <li><strong>Free</strong>: gratuito, con un solo account e limiti mensili su moduli, ricevute e certificazioni 730 (5 al mese ciascuno).</li>
+          <li><strong>Plus</strong>: utenti illimitati, iscrizioni online, ricevute e 730, fatture, entrate e uscite, app per tesserati e famiglie.</li>
+          <li><strong>Premium</strong>: tutto il Plus, più personalizzazioni sugli avvisi e archivio illimitato, pensato per polisportive e società grandi.</li>
+        </UL>
+        <P>Il prezzo dei piani a pagamento cambia in base al numero di tesserati (sotto o sopra i 70) e alla fatturazione mensile o annuale, IVA esclusa. La prova gratuita è di 14 giorni sul piano Premium, poi l'account passa al Free.</P>
+
+        <H2>I prezzi di ClubIS</H2>
+        <P>ClubIS costa €50 al mese per una società, €100 per chi ne gestisce più di una, €179 da cinque società in su, IVA esclusa, con il 15% di sconto pagando l'anno. Per le scuole calcio c'è ClubIS per Scuole Calcio a €30 al mese o €300 a stagione. Sui pagamenti online delle quote c'è una commissione dell'1,5%. La prova dura 7 giorni, senza carta di credito. Non esiste un piano gratuito.</P>
+
+        <H2>Dove cambia davvero: il calcio</H2>
+        <P>Un gestionale multisport deve andare bene per la pallavolo, il nuoto e la danza, quindi non può seguire le regole di un solo sport. ClubIS fa alcune cose che hanno senso solo nel calcio:</P>
+        <UL>
+          <li>il segretario incolla il testo del comunicato ufficiale e squalifiche e ammonizioni vengono applicate alla rosa;</li>
+          <li>la pagina delle disponibilità dice chi può giocare prima di preparare la distinta;</li>
+          <li>il calendario si importa dal PDF che la società scarica dalla FIGC;</li>
+          <li>ci sono 11 dashboard, una per ruolo, dal presidente al custode del campo.</li>
+        </UL>
+        <P>ClubIS non è collegato al portale della FIGC: lavora sui documenti che la società scarica già.</P>
+
+        <H2>Quando scegliere uno o l'altro</H2>
+        <P>Se la tua associazione fa più sport, o ti basta un piano gratuito per tenere l'anagrafica, Golee ha più senso. Se gestisci una società di calcio e il problema sono squalifiche, distinte e certificati, prova ClubIS per 7 giorni con i tuoi dati e confronta.</P>
+      </>
+    ),
+  },
+  {
+    slug: "gestionale-asd-calcio",
+    title: "Gestionale per ASD di calcio: cosa serve a una società dilettantistica",
+    description: "Una ASD di calcio ha bisogno di tesseramenti, certificati medici, quote, ricevute e prima nota, ma anche di squalifiche e distinte. Cosa cercare in un gestionale e quanto costa ClubIS.",
+    publishDate: "2026-12-06",
+    readingMinutes: 4,
+    body: (
+      <>
+        <P>Quasi tutte le società di calcio dilettantistiche sono ASD o SSD. Dal punto di vista amministrativo hanno gli stessi obblighi di qualsiasi associazione sportiva: soci, quote, ricevute, prima nota. Ma il lavoro della settimana è fatto di cose che esistono solo nel calcio: il comunicato ufficiale del giovedì, la distinta del sabato, i certificati medici di cento ragazzi.</P>
+
+        <H2>La parte amministrativa</H2>
+        <P>In ClubIS le quote si dividono in piani da 2 a 12 rate, i genitori ricevono i promemoria e pagano dal telefono, e ogni pagamento genera la ricevuta valida per la detrazione 730. Ci sono prima nota, registro IVA, il file SEPA per pagare i rimborsi in un colpo solo e una libreria di 36 modelli di documento.</P>
+
+        <H2>La parte che un gestionale generico non fa</H2>
+        <P>Qui una ASD di calcio si accorge della differenza. Il segretario incolla il comunicato ufficiale e ClubIS applica squalifiche e ammonizioni alla rosa. La pagina delle disponibilità mostra chi può giocare. I certificati medici mandano un avviso a 30 giorni, a 7 giorni e il giorno della scadenza. Il calendario si importa dal PDF della FIGC.</P>
+
+        <H2>Chi lo usa</H2>
+        <P>Ogni persona della società entra con il suo ruolo e vede solo il suo lavoro: presidente, segretario, direttore sportivo, allenatore, medico, team manager, ufficio stampa, custode, e poi giocatori e famiglie con la loro app. Lo staff si invita con un link e la rosa si importa da un file CSV.</P>
+
+        <H2>Quanto costa</H2>
+        <P>€50 al mese per una società, IVA esclusa, 15% di sconto pagando l'anno, nessun costo di attivazione. Per una scuola calcio senza prima squadra c'è <a href="/clubis-scuole-calcio" style={{ color: "var(--c-green)" }}>ClubIS per Scuole Calcio</a> a €30 al mese. La prova dura 7 giorni e non chiede la carta.</P>
+      </>
+    ),
+  },
+  {
+    slug: "app-per-allenatori-calcio",
+    title: "App per allenatori di calcio: presenze, convocazioni e valutazioni dal telefono",
+    description: "Cosa serve a un allenatore di calcio dilettanti o di settore giovanile: presenze, convocazioni con risposta, statistiche, valutazioni da condividere con le famiglie e lavagna tattica. Come lo fa ClubIS.",
+    publishDate: "2026-12-06",
+    readingMinutes: 4,
+    body: (
+      <>
+        <P>Un allenatore di calcio dilettanti passa più tempo su WhatsApp che sulla lavagna. Chi viene all'allenamento, chi risponde alla convocazione, chi ha il certificato scaduto: sono messaggi sparsi in tre gruppi diversi. Un'app per allenatori serve se raccoglie queste cose in un posto e si usa a bordo campo, dal telefono.</P>
+
+        <H2>Presenze e convocazioni</H2>
+        <P>Nella dashboard dell'allenatore di ClubIS le presenze si segnano dal telefono, con il motivo dell'assenza. Le convocazioni arrivano a giocatori e famiglie, e le risposte si vedono man mano che arrivano.</P>
+
+        <H2>Statistiche e valutazioni</H2>
+        <P>Per ogni giocatore ci sono presenze, gol, assist e cartellini. L'allenatore dà valutazioni da 1 a 10 su tecnica, tattica, fisico e mentalità, e la cronologia mostra come cresce il ragazzo nel corso della stagione. È l'allenatore a decidere se la famiglia può vederle.</P>
+
+        <H2>Allenamenti e tattica</H2>
+        <P>Le sessioni si pianificano per tipo (tecnico, tattico, fisico, partitella) e c'è uno schema tattico interattivo dove spostare i giocatori trascinandoli.</P>
+
+        <H2>Perché dentro un gestionale</H2>
+        <P>Un'app solo per l'allenatore non sa se un ragazzo è squalificato o ha il certificato scaduto. In ClubIS l'allenatore lavora sugli stessi dati del segretario e del medico, quindi la disponibilità per la partita tiene conto di squalifiche e comunicati. La società paga una volta sola, €50 al mese, e l'allenatore entra con il suo ruolo.</P>
+      </>
+    ),
+  },
 ];

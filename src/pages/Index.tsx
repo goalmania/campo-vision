@@ -8,8 +8,7 @@ import DemoRequestDialog from "@/components/DemoRequestDialog";
 import ExitIntentPopup from "@/components/ExitIntentPopup";
 import {
   PitchPage, Board, Heading, Halfway, StartingEleven, Gallery, Steps, Faq, Kickoff, SiteFooter, Ticks,
-  TRIAL_CLUB, TRIAL_SCUOLA, TRIAL_SCOUT, type HalfRow,
-} from "@/components/pitch/Pitch";
+  TRIAL_CLUB, TRIAL_SCUOLA, TRIAL_SCOUT, type HalfRow, Guides } from "@/components/pitch/Pitch";
 import { ROLES, CLUBSHOTS, SCUOLA_CALCIO_HIGHLIGHTS, SCUOLA_CALCIO_FAMILY_POINTS } from "@/data/site";
 import clubPresidenza from "@/assets/clubis-presidenza.webp";
 import shotDmDashboard from "@/assets/dmscout-dashboard.webp";
@@ -255,6 +254,8 @@ const Index = () => {
         <Heading title={<>Prima di <span className="text-cis-green">provarlo</span></>} />
         <Faq items={FAQS} />
       </section>
+
+      <Guides slugs={["gestionale-asd-calcio", "golee-prezzi-alternativa-calcio", "gestionale-scuola-calcio-cosa-deve-fare", "squalificati-distinta-gara-calcio-dilettanti"]} />
 
       <Kickoff source="contatti-inline" title={<>Provalo sulla tua società<span className="block text-cis-green">per 7 giorni</span></>} />
       <SiteFooter />
