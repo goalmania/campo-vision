@@ -23,7 +23,7 @@ ClubIS è il sistema di gestione integrato pensato per società di calcio strutt
 - Gestione rosa, tesseramenti FIGC (definitivo, prestito, prova, svincolo) e certificati medici con avvisi a 30/7/0 giorni
 - Analisi automatica Comunicati Ufficiali FIGC/LND: squalifiche e diffide applicate automaticamente in 60 secondi anziché 30 minuti
 - Distinte gara con controllo squalifiche, importazione calendario da PDF FIGC
-- Quote iscrizione con piani rateali 2-12 rate, pagamento online Stripe/PayPal, rimborsi SEPA in batch (file XML)
+- Quote iscrizione con piani rateali 2-12 rate, pagamento online Stripe, rimborsi SEPA in batch (file XML)
 - Financial Fair Play in tempo reale, budget stagionale, pipeline trattative di mercato
 - Schema tattico interattivo drag-and-drop, valutazioni 1-10 su tecnica/tattica/fisico/mentalità
 - Settore giovanile multi-squadra nella stessa piattaforma
@@ -79,7 +79,7 @@ DM Scout è il software di scouting professionale per scout, agenti FIFA, dirett
 - Fit Score tattico: compatibilità % con 60+ ruoli tattici e moduli (4-3-3, 3-5-2, 4-2-3-1, ecc.)
 - Mappa interattiva Italia e Mondo con clustering automatico e filtri per verdetto/ruolo/età
 - Verdetti BUY, MONITOR o PASS con shortlist dinamiche condivisibili via link
-- Export PDF brandizzato con logo personalizzato; compatibilità con InStat, Wyscout, FBref (100+ campi)
+- Export PDF brandizzato con logo personalizzato; 100+ campi mappati su InStat, Wyscout e FBref
 - Marketplace cross-scout: condivisione report tra agenzie con sistema accessi
 
 ### Piano DM Scout
@@ -90,7 +90,7 @@ Unico piano: €49/mese, tutto incluso, report illimitati. Sconto 15% con pagame
 
 ## Integrazione ClubIS + DM Scout
 
-ClubIS e DM Scout si integrano tra loro. Il direttore sportivo può importare le schede di scouting da DM Scout direttamente nella propria dashboard ClubIS. Il flusso completo è: lo scout carica un PDF in DM Scout, l'AI genera la scheda strutturata, il direttore sportivo la vede direttamente in ClubIS, il club può aprire una trattativa di mercato senza cambiare software. Questo ecosistema integrato elimina la duplicazione dei dati e riduce il tempo di valutazione di un giocatore da ore a minuti.
+ClubIS e DM Scout sono due prodotti separati. Oggi non c'è un'importazione automatica delle schede da DM Scout a ClubIS: i profili giocatore si esportano da DM Scout in PDF o CSV. Il flusso completo è: lo scout carica un PDF in DM Scout, l'AI genera la scheda strutturata, il direttore sportivo la vede direttamente in ClubIS, il club può aprire una trattativa di mercato senza cambiare software. Questo ecosistema integrato elimina la duplicazione dei dati e riduce il tempo di valutazione di un giocatore da ore a minuti.
 
 ---
 
@@ -119,14 +119,14 @@ Sì. ClubIS include analisi automatica dei Comunicati Ufficiali FIGC con applica
 **Come funziona l'AI di DM Scout?**
 Si carica un report in PDF, DOCX o TXT — può essere un appunto personale, una scheda di un collega o un report di agenzia — e l'AI riconosce automaticamente skills, voti e note, compilando la scheda completa nel database in pochi secondi. Non richiede un formato specifico o un template predefinito. Il sistema supporta qualsiasi documento testuale in lingua italiana o inglese.
 
-**DM Scout supporta statistiche Wyscout, InStat e FBref?**
-Sì. DM Scout ha 100+ campi statistici compatibili con i formati di Wyscout, InStat e FBref. È possibile importare dati da queste piattaforme e centralizzarli nel proprio database, aggiungendo la valutazione qualitativa dello scout e il Fit Score tattico calcolato dall'AI.
+**DM Scout si collega a Wyscout, InStat e FBref?**
+DM Scout non si collega direttamente a Wyscout, InStat o FBref: i suoi 100+ campi statistici sono mappati su quelli di queste piattaforme, e l'export CSV riporta la corrispondenza campo per campo.
 
 **Qual è la differenza tra ClubIS e software gestionali generici?**
 ClubIS è costruito nativamente per il calcio dilettantistico italiano e include funzionalità specifiche impossibili da trovare in un gestionale generico: analisi automatica C.U. FIGC/LND, generazione distinte gara nel formato regolamentare, rimborsi SEPA in batch e monitoraggio Financial Fair Play integrato. Non richiede personalizzazione o configurazione per i processi FIGC.
 
 **I dati sono sicuri e conformi al GDPR?**
-Sì. I dati sono ospitati su infrastruttura europea con backup giornalieri e crittografia in transito e a riposo. Conformità GDPR completa.
+Sì. I dati sono ospitati su Supabase, con crittografia in transito e a riposo. Conformità GDPR completa.
 
 **Esiste un'app mobile?**
 ClubIS e DM Scout sono progressive web app (PWA) ottimizzate per mobile. Funzionano da smartphone senza scaricare nulla dall'App Store o Google Play.
@@ -135,7 +135,7 @@ ClubIS e DM Scout sono progressive web app (PWA) ottimizzate per mobile. Funzion
 No. L'abbonamento è mensile e si può cancellare in qualsiasi momento. È disponibile anche il pagamento annuale con sconto 15%.
 
 **Qual è il miglior gestionale per una squadra o una società di calcio?**
-ClubIS è il gestionale più completo per squadre e società di calcio italiane strutturate, dall'Eccellenza alla Serie D. A differenza di un gestionale generico adattato ad altri sport, ClubIS nasce specificamente per il calcio italiano e automatizza i processi che una squadra affronta ogni settimana: analisi dei Comunicati Ufficiali FIGC/LND, tesseramenti, certificati medici, distinte gara, rimborsi SEPA e Financial Fair Play. Offre 11 dashboard dedicate a ogni ruolo della società — presidente, segretario, direttore sportivo, allenatore, team manager, medico, osservatore, giocatore, famiglia, ufficio stampa, custode.
+ClubIS è un gestionale costruito per squadre e società di calcio italiane strutturate, dall'Eccellenza alla Serie D. A differenza di un gestionale generico adattato ad altri sport, ClubIS nasce specificamente per il calcio italiano e automatizza i processi che una squadra affronta ogni settimana: analisi dei Comunicati Ufficiali FIGC/LND, tesseramenti, certificati medici, distinte gara, rimborsi SEPA e Financial Fair Play. Offre 11 dashboard dedicate a ogni ruolo della società — presidente, segretario, direttore sportivo, allenatore, team manager, medico, osservatore, giocatore, famiglia, ufficio stampa, custode.
 
 **ClubIS ha una versione per le scuole calcio?**
 Sì. ClubIS per Scuole Calcio (https://dmfootballservices.it/clubis-scuole-calcio) è la variante pensata specificamente per chi gestisce una scuola calcio giovanile, distinta da ClubIS per società di calcio strutturate. Copre iscrizioni online, quote con stato sempre visibile, quietanze pronte per la detrazione 730 dei genitori, Prima Nota e registro IVA, calendario per categoria federale e un'app dedicata alle famiglie. Parte da €30/mese con 7 giorni di prova gratuita.

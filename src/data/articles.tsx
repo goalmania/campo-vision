@@ -209,13 +209,13 @@ export const ARTICLES: Article[] = [
         <H2>Cosa serve per gestirlo senza un commercialista dedicato</H2>
         <UL>
           <li>Un'anagrafica unica dove ogni tesserato ha il proprio piano di pagamento (2-12 rate) e lo stato aggiornato automaticamente</li>
-          <li>Pagamento online delle quote (carta, Stripe/PayPal) invece di contanti o bonifici sparsi, per avere una traccia automatica di ogni incasso</li>
+          <li>Pagamento online delle quote (carta, Stripe) invece di contanti o bonifici sparsi, per avere una traccia automatica di ogni incasso</li>
           <li>Generazione automatica del file XML dei rimborsi da caricare in banca, senza ricopiare IBAN e importi a mano uno per uno</li>
           <li>Un quadro in tempo reale di quanto è stato incassato rispetto a quanto previsto — la stessa base dati usata per il monitoraggio del <a href="/risorse/financial-fair-play-calcio-dilettantistico" style={{ color: "var(--c-green)" }}>Financial Fair Play</a> del club</li>
         </UL>
 
         <H2>Come lo fa ClubIS</H2>
-        <P>La dashboard Presidente e Segretario di <a href="/clubis" style={{ color: "var(--c-green)" }}>ClubIS</a> include quote iscrizione con piani rateali da 2 a 12 rate e pagamento online Stripe/PayPal, oltre alla generazione di rimborsi SEPA in batch con file XML pronto per la banca — così il tesoriere carica un solo file invece di ripetere lo stesso bonifico decine di volte a fine mese, e il presidente vede in ogni momento quante quote sono state effettivamente incassate rispetto al budget previsto.</P>
+        <P>La dashboard Presidente e Segretario di <a href="/clubis" style={{ color: "var(--c-green)" }}>ClubIS</a> include quote iscrizione con piani rateali da 2 a 12 rate e pagamento online Stripe, oltre alla generazione di rimborsi SEPA in batch con file XML pronto per la banca — così il tesoriere carica un solo file invece di ripetere lo stesso bonifico decine di volte a fine mese, e il presidente vede in ogni momento quante quote sono state effettivamente incassate rispetto al budget previsto.</P>
 
         <H2>Domande frequenti</H2>
         <P><strong>Serve un conto business dedicato per usare i rimborsi SEPA in batch?</strong><br/>No: il file XML generato è compatibile con il normale portale online della maggior parte delle banche italiane; serve solo che il conto supporti il caricamento di bonifici multipli da file, una funzione ormai comune anche sui conti base.</P>

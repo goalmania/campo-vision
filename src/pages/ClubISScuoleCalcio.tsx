@@ -108,7 +108,7 @@ const ClubISScuoleCalcio = () => {
               Dritti sul conto corrente della società. Non passano da noi e non restano in sospeso in attesa di un bonifico.
             </p>
             <div className="mt-8 pt-8 border-t border-cis-line space-y-4 text-[16px] leading-relaxed text-cis-muted">
-              <p>Nessun canone sui pagamenti e nessun costo fisso: si paga una commissione dell'1,5% solo quando c'è un incasso, la metà di quella del principale concorrente di settore.</p>
+              <p>Nessun canone sui pagamenti e nessun costo fisso: si paga una commissione dell'1,5% solo quando c'è un incasso.</p>
               <p>Metà commissione (0,75%) la vede il genitore come piccolo sovrapprezzo al pagamento, l'altra metà (0,75%) è trattenuta sull'incasso della società. È dichiarata e visibile, mai nascosta in un contratto.</p>
             </div>
           </div>
